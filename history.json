@@ -89535,7 +89535,8 @@
       "correct_btts": true,
       "verified_at": "2026-12-07T16:49:22.528223",
       "odds_movement_pct": -6.98,
-      "odds_is_sharp": false
+      "odds_is_sharp": false,
+      "elo_updated": true
     },
     {
       "fixture_id": "559606",
@@ -90399,7 +90400,8 @@
       "correct_btts": true,
       "verified_at": "2026-12-07T16:49:22.667278",
       "odds_movement_pct": 8.66,
-      "odds_is_sharp": false
+      "odds_is_sharp": false,
+      "elo_updated": true
     },
     {
       "fixture_id": "565879",
@@ -90449,7 +90451,8 @@
       "correct_btts": true,
       "verified_at": "2026-12-07T16:49:22.811070",
       "odds_movement_pct": 15.38,
-      "odds_is_sharp": false
+      "odds_is_sharp": false,
+      "elo_updated": true
     },
     {
       "fixture_id": "565881",
@@ -90499,7 +90502,8 @@
       "correct_btts": true,
       "verified_at": "2026-12-07T16:49:23.155459",
       "odds_movement_pct": -13.95,
-      "odds_is_sharp": false
+      "odds_is_sharp": false,
+      "elo_updated": true
     },
     {
       "fixture_id": "565883",
@@ -90547,7 +90551,8 @@
       "correct_1x2": true,
       "correct_over": false,
       "correct_btts": false,
-      "verified_at": "2026-12-07T16:49:23.306119"
+      "verified_at": "2026-12-07T16:49:23.306119",
+      "elo_updated": true
     },
     {
       "fixture_id": "565878",
@@ -90597,7 +90602,8 @@
       "correct_btts": true,
       "verified_at": "2026-12-07T16:49:23.653705",
       "odds_movement_pct": -1.42,
-      "odds_is_sharp": false
+      "odds_is_sharp": false,
+      "elo_updated": true
     },
     {
       "fixture_id": "559604",
@@ -90851,7 +90857,8 @@
       "correct_btts": true,
       "verified_at": "2026-12-07T16:49:00.178171",
       "odds_movement_pct": -6.39,
-      "odds_is_sharp": false
+      "odds_is_sharp": false,
+      "elo_updated": true
     },
     {
       "fixture_id": "558817",
@@ -91103,7 +91110,8 @@
       "correct_btts": false,
       "verified_at": "2026-12-07T16:49:30.905667",
       "odds_movement_pct": 0.0,
-      "odds_is_sharp": false
+      "odds_is_sharp": false,
+      "elo_updated": true
     },
     {
       "fixture_id": "558818",
@@ -91153,7 +91161,8 @@
       "correct_btts": true,
       "verified_at": "2026-12-07T16:49:31.067782",
       "odds_movement_pct": -8.18,
-      "odds_is_sharp": false
+      "odds_is_sharp": false,
+      "elo_updated": true
     },
     {
       "fixture_id": "567368",
@@ -91305,7 +91314,8 @@
       "correct_btts": false,
       "verified_at": "2026-12-07T16:49:14.856075",
       "odds_movement_pct": 22.47,
-      "odds_is_sharp": false
+      "odds_is_sharp": false,
+      "elo_updated": true
     },
     {
       "fixture_id": "567371",
@@ -91355,7 +91365,8 @@
       "correct_btts": false,
       "verified_at": "2026-12-07T16:49:15.005668",
       "odds_movement_pct": 11.35,
-      "odds_is_sharp": false
+      "odds_is_sharp": false,
+      "elo_updated": true
     },
     {
       "fixture_id": "561979",
@@ -91895,7 +91906,8 @@
       "correct_btts": true,
       "verified_at": "2026-12-07T16:49:37.931224",
       "odds_movement_pct": 5.18,
-      "odds_is_sharp": false
+      "odds_is_sharp": false,
+      "elo_updated": true
     },
     {
       "fixture_id": "558500",
@@ -91945,7 +91957,8 @@
       "correct_btts": false,
       "verified_at": "2026-12-07T16:49:38.272831",
       "odds_movement_pct": 5.52,
-      "odds_is_sharp": false
+      "odds_is_sharp": false,
+      "elo_updated": true
     },
     {
       "fixture_id": "558505",
@@ -91995,7 +92008,8 @@
       "correct_btts": false,
       "verified_at": "2026-12-07T16:49:38.406077",
       "odds_movement_pct": 4.92,
-      "odds_is_sharp": false
+      "odds_is_sharp": false,
+      "elo_updated": true
     },
     {
       "fixture_id": "560666",
@@ -92351,7 +92365,8 @@
       "correct_btts": true,
       "verified_at": "2026-12-07T16:49:07.588848",
       "odds_movement_pct": -2.88,
-      "odds_is_sharp": false
+      "odds_is_sharp": false,
+      "elo_updated": true
     },
     {
       "fixture_id": "564775",
@@ -92401,7 +92416,8 @@
       "correct_btts": true,
       "verified_at": "2026-12-07T16:49:07.940074",
       "odds_movement_pct": 20.82,
-      "odds_is_sharp": false
+      "odds_is_sharp": false,
+      "elo_updated": true
     },
     {
       "fixture_id": "565876",
@@ -92451,7 +92467,8 @@
       "correct_btts": true,
       "verified_at": "2026-12-07T16:49:23.815708",
       "odds_movement_pct": 15.51,
-      "odds_is_sharp": false
+      "odds_is_sharp": false,
+      "elo_updated": true
     },
     {
       "fixture_id": "565880",
@@ -92499,7 +92516,8 @@
       "correct_1x2": true,
       "correct_over": true,
       "correct_btts": true,
-      "verified_at": "2026-12-07T16:49:23.987767"
+      "verified_at": "2026-12-07T16:49:23.987767",
+      "elo_updated": true
     },
     {
       "fixture_id": "559608",
@@ -92549,7 +92567,8 @@
       "correct_btts": true,
       "verified_at": "2026-12-07T16:49:00.569385",
       "odds_movement_pct": -0.48,
-      "odds_is_sharp": false
+      "odds_is_sharp": false,
+      "elo_updated": true
     },
     {
       "fixture_id": "559607",
@@ -92599,7 +92618,8 @@
       "correct_btts": false,
       "verified_at": "2026-12-07T16:49:00.720714",
       "odds_movement_pct": 6.7,
-      "odds_is_sharp": false
+      "odds_is_sharp": false,
+      "elo_updated": true
     },
     {
       "fixture_id": "558810",
@@ -92697,7 +92717,8 @@
       "correct_btts": true,
       "verified_at": "2026-12-07T16:49:15.356437",
       "odds_movement_pct": -19.65,
-      "odds_is_sharp": false
+      "odds_is_sharp": false,
+      "elo_updated": true
     },
     {
       "fixture_id": "567373",
@@ -92747,7 +92768,8 @@
       "correct_btts": false,
       "verified_at": "2026-12-07T16:49:15.710116",
       "odds_movement_pct": 13.47,
-      "odds_is_sharp": false
+      "odds_is_sharp": false,
+      "elo_updated": true
     },
     {
       "fixture_id": "558506",
@@ -92775,27 +92797,29 @@
       "pred_combo_prob": 0.7595,
       "pred_over15": 0.7595,
       "pred_under35": 0.704,
-      "correct_combo": null,
+      "correct_combo": true,
       "ov_score": 76.5,
       "ov_edge": 18.4,
       "ov_misalign": null,
       "ov_movement": null,
       "ov_is_sharp": null,
-      "clv": null,
+      "clv": 19.14,
       "pp_result": "1X",
       "pp_label": "\ud83d\udee1\ufe0f 1X",
       "pp_i_casa": 4.35,
       "pp_i_ospite": 1.1,
       "pp_D": 3.25,
       "pp_pct": 61.9,
-      "correct_pp": null,
-      "result": null,
-      "goals_home": null,
-      "goals_away": null,
-      "correct_1x2": null,
-      "correct_over": null,
-      "correct_btts": null,
-      "verified_at": null
+      "correct_pp": true,
+      "result": "1",
+      "goals_home": 2,
+      "goals_away": 1,
+      "correct_1x2": true,
+      "correct_over": true,
+      "correct_btts": true,
+      "verified_at": "2026-12-08T16:26:19.593307",
+      "odds_movement_pct": 4.8,
+      "odds_is_sharp": false
     },
     {
       "fixture_id": "558503",
@@ -92823,27 +92847,29 @@
       "pred_combo_prob": 0.7925,
       "pred_over15": 0.7925,
       "pred_under35": 0.6596,
-      "correct_combo": null,
+      "correct_combo": true,
       "ov_score": 36.2,
       "ov_edge": -5.1,
       "ov_misalign": null,
       "ov_movement": null,
       "ov_is_sharp": null,
-      "clv": null,
+      "clv": -5.49,
       "pp_result": "X",
       "pp_label": "\u2696\ufe0f FISSA X",
       "pp_i_casa": 2.4,
       "pp_i_ospite": 2.04,
       "pp_D": 0.36,
       "pp_pct": 51.3,
-      "correct_pp": null,
-      "result": null,
-      "goals_home": null,
-      "goals_away": null,
-      "correct_1x2": null,
-      "correct_over": null,
-      "correct_btts": null,
-      "verified_at": null
+      "correct_pp": false,
+      "result": "1",
+      "goals_home": 3,
+      "goals_away": 1,
+      "correct_1x2": true,
+      "correct_over": true,
+      "correct_btts": true,
+      "verified_at": "2026-12-08T16:26:19.807825",
+      "odds_movement_pct": 2.38,
+      "odds_is_sharp": false
     },
     {
       "fixture_id": "560676",
@@ -92944,7 +92970,8 @@
       "correct_btts": true,
       "verified_at": "2026-12-07T16:49:08.078123",
       "odds_movement_pct": 8.49,
-      "odds_is_sharp": false
+      "odds_is_sharp": false,
+      "elo_updated": true
     },
     {
       "fixture_id": "575413",
@@ -93404,27 +93431,29 @@
       "pred_combo_prob": 0.8158,
       "pred_over15": 0.6499,
       "pred_under35": 0.8158,
-      "correct_combo": null,
+      "correct_combo": false,
       "ov_score": 30.3,
       "ov_edge": -1.3,
       "ov_misalign": null,
       "ov_movement": null,
       "ov_is_sharp": null,
-      "clv": null,
+      "clv": -2.96,
       "pp_result": "X2",
       "pp_label": "\ud83d\udee1\ufe0f X2",
       "pp_i_casa": 3.45,
       "pp_i_ospite": 5.86,
       "pp_D": -2.41,
       "pp_pct": 41.2,
-      "correct_pp": null,
-      "result": null,
-      "goals_home": null,
-      "goals_away": null,
-      "correct_1x2": null,
-      "correct_over": null,
-      "correct_btts": null,
-      "verified_at": null
+      "correct_pp": false,
+      "result": "1",
+      "goals_home": 4,
+      "goals_away": 2,
+      "correct_1x2": true,
+      "correct_over": false,
+      "correct_btts": false,
+      "verified_at": "2026-12-08T16:26:06.014703",
+      "odds_movement_pct": 1.6,
+      "odds_is_sharp": false
     },
     {
       "fixture_id": "560673",
@@ -93780,7 +93809,8 @@
       "correct_btts": false,
       "verified_at": "2026-12-07T16:49:51.687683",
       "odds_movement_pct": 6.4,
-      "odds_is_sharp": false
+      "odds_is_sharp": false,
+      "elo_updated": true
     },
     {
       "fixture_id": "560681",
@@ -93830,7 +93860,8 @@
       "correct_btts": false,
       "verified_at": "2026-12-07T16:49:52.104418",
       "odds_movement_pct": 0.84,
-      "odds_is_sharp": false
+      "odds_is_sharp": false,
+      "elo_updated": true
     },
     {
       "fixture_id": "564771",
@@ -93880,7 +93911,8 @@
       "correct_btts": true,
       "verified_at": "2026-12-07T16:49:08.224479",
       "odds_movement_pct": -8.93,
-      "odds_is_sharp": false
+      "odds_is_sharp": false,
+      "elo_updated": true
     },
     {
       "fixture_id": "564769",
@@ -93908,27 +93940,29 @@
       "pred_combo_prob": 0.8174,
       "pred_over15": 0.6479,
       "pred_under35": 0.8174,
-      "correct_combo": null,
+      "correct_combo": false,
       "ov_score": 50.6,
       "ov_edge": 3.2,
       "ov_misalign": null,
       "ov_movement": null,
       "ov_is_sharp": null,
-      "clv": null,
+      "clv": 0.77,
       "pp_result": "12",
       "pp_label": "\ud83d\udd00 1-2",
       "pp_i_casa": 5.7,
       "pp_i_ospite": 1.68,
       "pp_D": 4.02,
       "pp_pct": 64.7,
-      "correct_pp": null,
-      "result": null,
-      "goals_home": null,
-      "goals_away": null,
-      "correct_1x2": null,
-      "correct_over": null,
-      "correct_btts": null,
-      "verified_at": null
+      "correct_pp": true,
+      "result": "1",
+      "goals_home": 6,
+      "goals_away": 1,
+      "correct_1x2": true,
+      "correct_over": false,
+      "correct_btts": false,
+      "verified_at": "2026-12-08T16:25:58.796739",
+      "odds_movement_pct": 0.0,
+      "odds_is_sharp": false
     },
     {
       "fixture_id": "575422",
@@ -94026,7 +94060,8 @@
       "correct_btts": false,
       "verified_at": "2026-12-07T16:49:52.268875",
       "odds_movement_pct": 3.39,
-      "odds_is_sharp": false
+      "odds_is_sharp": false,
+      "elo_updated": true
     },
     {
       "fixture_id": "565888",
@@ -97533,7 +97568,151 @@
       "correct_over": null,
       "correct_btts": null,
       "verified_at": null
+    },
+    {
+      "fixture_id": "558497",
+      "home": "Atalanta BC",
+      "away": "Genoa CFC",
+      "league": "Serie A",
+      "comp_code": "SA",
+      "season": "2026/2027",
+      "stage": "REGULAR_SEASON",
+      "matchday": 15,
+      "first_leg": null,
+      "date": "14/12/2026",
+      "time": "18:30",
+      "predicted_at": "2026-12-08T16:20:15.635431",
+      "pred_home": 0.5851,
+      "pred_draw": 0.239,
+      "pred_away": 0.1759,
+      "pred_over25": 0.6244,
+      "pred_btts": 0.6323,
+      "pred_best": "1",
+      "pred_conf": 0.3624,
+      "pred_raw_conf": 0.3624,
+      "pred_combo_label": "1+O1.5",
+      "pred_combo_leg": "O1.5",
+      "pred_combo_prob": 0.8315,
+      "pred_over15": 0.8315,
+      "pred_under35": 0.598,
+      "correct_combo": null,
+      "ov_score": 63.4,
+      "ov_edge": 5.8,
+      "ov_misalign": null,
+      "ov_movement": null,
+      "ov_is_sharp": null,
+      "clv": null,
+      "pp_result": "X",
+      "pp_label": "\u2696\ufe0f FISSA X",
+      "pp_i_casa": 4.5,
+      "pp_i_ospite": 4.5,
+      "pp_D": 0.0,
+      "pp_pct": 50.0,
+      "correct_pp": null,
+      "result": null,
+      "goals_home": null,
+      "goals_away": null,
+      "correct_1x2": null,
+      "correct_over": null,
+      "correct_btts": null,
+      "verified_at": null
+    },
+    {
+      "fixture_id": "558496",
+      "home": "Juventus FC",
+      "away": "AC Monza",
+      "league": "Serie A",
+      "comp_code": "SA",
+      "season": "2026/2027",
+      "stage": "REGULAR_SEASON",
+      "matchday": 15,
+      "first_leg": null,
+      "date": "14/12/2026",
+      "time": "20:45",
+      "predicted_at": "2026-12-08T16:20:16.913595",
+      "pred_home": 0.7177,
+      "pred_draw": 0.2282,
+      "pred_away": 0.054,
+      "pred_over25": 0.6174,
+      "pred_btts": 0.5044,
+      "pred_best": "1",
+      "pred_conf": 0.4839,
+      "pred_raw_conf": 0.4839,
+      "pred_combo_label": "1+O1.5",
+      "pred_combo_leg": "O1.5",
+      "pred_combo_prob": 0.8271,
+      "pred_over15": 0.8271,
+      "pred_under35": 0.6054,
+      "correct_combo": null,
+      "ov_score": 48.8,
+      "ov_edge": 3.3,
+      "ov_misalign": null,
+      "ov_movement": null,
+      "ov_is_sharp": null,
+      "clv": null,
+      "pp_result": "1",
+      "pp_label": "\ud83c\udfaf FISSA 1",
+      "pp_i_casa": 10.35,
+      "pp_i_ospite": 0.66,
+      "pp_D": 9.69,
+      "pp_pct": 85.4,
+      "correct_pp": null,
+      "result": null,
+      "goals_home": null,
+      "goals_away": null,
+      "correct_1x2": null,
+      "correct_over": null,
+      "correct_btts": null,
+      "verified_at": null
+    },
+    {
+      "fixture_id": "564780",
+      "home": "Real Madrid CF",
+      "away": "CA Osasuna",
+      "league": "La Liga",
+      "comp_code": "PD",
+      "season": "2026/2027",
+      "stage": "REGULAR_SEASON",
+      "matchday": 16,
+      "first_leg": null,
+      "date": "13/12/2026",
+      "time": "21:00",
+      "predicted_at": "2026-12-08T16:21:24.641272",
+      "pred_home": 0.7514,
+      "pred_draw": 0.2065,
+      "pred_away": 0.0421,
+      "pred_over25": 0.7407,
+      "pred_btts": 0.5959,
+      "pred_best": "1",
+      "pred_conf": 0.519,
+      "pred_raw_conf": 0.519,
+      "pred_combo_label": "1+O1.5",
+      "pred_combo_leg": "O1.5",
+      "pred_combo_prob": 0.8976,
+      "pred_over15": 0.8976,
+      "pred_under35": 0.4613,
+      "correct_combo": null,
+      "ov_score": 34.9,
+      "ov_edge": -8.1,
+      "ov_misalign": null,
+      "ov_movement": null,
+      "ov_is_sharp": null,
+      "clv": null,
+      "pp_result": "1",
+      "pp_label": "\ud83c\udfaf FISSA 1",
+      "pp_i_casa": 10.05,
+      "pp_i_ospite": 0.64,
+      "pp_D": 9.41,
+      "pp_pct": 84.3,
+      "correct_pp": null,
+      "result": null,
+      "goals_home": null,
+      "goals_away": null,
+      "correct_1x2": null,
+      "correct_over": null,
+      "correct_btts": null,
+      "verified_at": null
     }
   ],
-  "last_updated": "2026-12-07T16:49:59.179026"
+  "last_updated": "2026-12-08T16:26:46.800021"
 }
