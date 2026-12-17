@@ -97790,7 +97790,8 @@
       "correct_btts": false,
       "verified_at": "2026-12-16T15:55:39.515914",
       "odds_movement_pct": 182.99,
-      "odds_is_sharp": false
+      "odds_is_sharp": false,
+      "elo_updated": true
     },
     {
       "fixture_id": "558497",
@@ -102254,5 +102255,5 @@
       "verified_at": null
     }
   ],
-  "last_updated": "2026-12-16T15:56:19.747108"
+  "last_updated": "2026-12-17T11:34:52.538084"
 }

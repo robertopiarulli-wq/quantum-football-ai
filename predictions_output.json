@@ -47,33 +47,33 @@
       "pp_label": "\u2696\ufe0f FISSA X",
       "pp_pct": 48.9
     },
-    "ov_score": 78.4,
+    "ov_score": 78.1,
     "ov_details": {
       "pinnacle_1": 3.02,
-      "pinnacle_X": 3.98,
-      "pinnacle_2": 2.23,
+      "pinnacle_X": 4.03,
+      "pinnacle_2": 2.21,
       "novig_1": 32.1,
-      "novig_X": 24.4,
-      "novig_2": 43.5,
-      "vig_pct": 3.08,
+      "novig_X": 24.1,
+      "novig_2": 43.9,
+      "vig_pct": 3.18,
       "our_prob": 52.0,
-      "mkt_prob": 43.5,
-      "value_edge": 8.5,
+      "mkt_prob": 43.9,
+      "value_edge": 8.2,
       "market_favorite": "2",
-      "movement_pct": 6.91,
+      "movement_pct": 9.82,
       "is_sharp": false,
-      "snapshots": 5,
+      "snapshots": 6,
       "open_home": 2.75,
-      "ov_score": 78.4,
+      "ov_score": 78.1,
       "components": {
         "value": 40.0,
         "coherence": 30.0,
         "movement": 2.0,
-        "liquidity": 6.4
+        "liquidity": 6.1
       }
     },
     "surprise_idx": 0.098,
-    "generated_at": "2026-12-16T15:51:05.645603"
+    "generated_at": "2026-12-17T11:29:41.955901"
   },
   {
     "league": "Serie A",
@@ -123,33 +123,33 @@
       "pp_label": "\ud83c\udfaf FISSA 2",
       "pp_pct": 16.8
     },
-    "ov_score": 36.8,
+    "ov_score": 36.4,
     "ov_details": {
-      "pinnacle_1": 9.49,
-      "pinnacle_X": 6.45,
+      "pinnacle_1": 9.44,
+      "pinnacle_X": 6.42,
       "pinnacle_2": 1.29,
       "novig_1": 10.2,
       "novig_X": 15.0,
-      "novig_2": 74.9,
-      "vig_pct": 3.56,
+      "novig_2": 74.8,
+      "vig_pct": 3.69,
       "our_prob": 69.3,
-      "mkt_prob": 74.9,
-      "value_edge": -5.6,
+      "mkt_prob": 74.8,
+      "value_edge": -5.5,
       "market_favorite": "2",
-      "movement_pct": 8.94,
+      "movement_pct": 8.26,
       "is_sharp": false,
-      "snapshots": 4,
+      "snapshots": 5,
       "open_home": 8.72,
-      "ov_score": 36.8,
+      "ov_score": 36.4,
       "components": {
         "value": 0.0,
         "coherence": 30.0,
         "movement": 2.0,
-        "liquidity": 4.8
+        "liquidity": 4.4
       }
     },
     "surprise_idx": 0.364,
-    "generated_at": "2026-12-16T15:51:06.217963"
+    "generated_at": "2026-12-17T11:29:42.673892"
   },
   {
     "league": "Serie A",
@@ -164,14 +164,14 @@
     "matchday": 16,
     "first_leg": null,
     "prediction": {
-      "home": 0.5465117390183066,
+      "home": 0.49651173901830653,
       "draw": 0.24846,
-      "away": 0.20502826098169338,
+      "away": 0.2550282609816935,
       "quantum_used": false,
       "goals_factor": 0.95,
-      "dc_1x": 0.7949717390183066,
-      "dc_x2": 0.45348826098169337,
-      "dc_12": 0.75154,
+      "dc_1x": 0.7449717390183065,
+      "dc_x2": 0.5034882609816935,
+      "dc_12": 0.7515400000000001,
       "over_25": 0.5740598110474823,
       "under_25": 0.42594018895251773,
       "over_15": 0.799,
@@ -184,12 +184,12 @@
       "combo_label": "1+O1.5",
       "combo_leg": "O1.5",
       "combo_prob": 0.799,
-      "combo_score": 0.4367,
+      "combo_score": 0.3967,
       "combo_certain": true,
-      "confidence": 0.4077,
-      "raw_confidence": 0.4077,
+      "confidence": 0.4154,
+      "raw_confidence": 0.4154,
       "best_out": "1",
-      "best_val": 0.5465117390183066
+      "best_val": 0.49651173901830653
     },
     "pp": {
       "pp_i_casa": 0.75,
@@ -199,33 +199,33 @@
       "pp_label": "\u2696\ufe0f FISSA X",
       "pp_pct": 44.2
     },
-    "ov_score": 52.2,
+    "ov_score": 37.2,
     "ov_details": {
-      "pinnacle_1": 1.87,
-      "pinnacle_X": 3.79,
-      "pinnacle_2": 4.28,
-      "novig_1": 51.8,
-      "novig_X": 25.6,
-      "novig_2": 22.6,
-      "vig_pct": 3.23,
-      "our_prob": 54.7,
-      "mkt_prob": 51.8,
-      "value_edge": 2.9,
+      "pinnacle_1": 1.85,
+      "pinnacle_X": 3.81,
+      "pinnacle_2": 4.32,
+      "novig_1": 52.2,
+      "novig_X": 25.4,
+      "novig_2": 22.4,
+      "vig_pct": 3.45,
+      "our_prob": 49.7,
+      "mkt_prob": 52.2,
+      "value_edge": -2.6,
       "market_favorite": "1",
-      "movement_pct": 5.03,
+      "movement_pct": 3.35,
       "is_sharp": false,
-      "snapshots": 4,
+      "snapshots": 5,
       "open_home": 1.79,
-      "ov_score": 52.2,
+      "ov_score": 37.2,
       "components": {
-        "value": 14.3,
+        "value": 0.0,
         "coherence": 30.0,
         "movement": 2.0,
-        "liquidity": 5.9
+        "liquidity": 5.2
       }
     },
-    "surprise_idx": 0.315,
-    "generated_at": "2026-12-16T15:51:06.981105"
+    "surprise_idx": 0.32,
+    "generated_at": "2026-12-17T11:29:43.608082"
   },
   {
     "league": "Serie A",
@@ -240,13 +240,13 @@
     "matchday": 16,
     "first_leg": null,
     "prediction": {
-      "home": 0.5457887921650235,
+      "home": 0.5957887921650236,
       "draw": 0.24944000000000002,
-      "away": 0.20477120783497646,
+      "away": 0.15477120783497642,
       "quantum_used": false,
       "goals_factor": 0.95,
-      "dc_1x": 0.7952287921650235,
-      "dc_x2": 0.4542112078349765,
+      "dc_1x": 0.8452287921650236,
+      "dc_x2": 0.40421120783497644,
       "dc_12": 0.75056,
       "over_25": 0.631200688816967,
       "under_25": 0.368799311183033,
@@ -260,12 +260,12 @@
       "combo_label": "1+O1.5",
       "combo_leg": "O1.5",
       "combo_prob": 0.8357,
-      "combo_score": 0.4561,
+      "combo_score": 0.4979,
       "combo_certain": true,
-      "confidence": 0.4165,
-      "raw_confidence": 0.4165,
+      "confidence": 0.4626,
+      "raw_confidence": 0.4626,
       "best_out": "1",
-      "best_val": 0.5457887921650235
+      "best_val": 0.5957887921650236
     },
     "pp": {
       "pp_i_casa": 10.2,
@@ -275,33 +275,33 @@
       "pp_label": "\ud83d\udd00 1-2",
       "pp_pct": 69.1
     },
-    "ov_score": 76.6,
+    "ov_score": 76.5,
     "ov_details": {
-      "pinnacle_1": 2.64,
+      "pinnacle_1": 2.62,
       "pinnacle_X": 3.61,
-      "pinnacle_2": 2.67,
-      "novig_1": 36.8,
+      "pinnacle_2": 2.69,
+      "novig_1": 37.0,
       "novig_X": 26.9,
-      "novig_2": 36.4,
-      "vig_pct": 3.03,
-      "our_prob": 54.6,
-      "mkt_prob": 36.8,
-      "value_edge": 17.8,
+      "novig_2": 36.1,
+      "vig_pct": 3.04,
+      "our_prob": 59.6,
+      "mkt_prob": 37.0,
+      "value_edge": 22.5,
       "market_favorite": "1",
-      "movement_pct": 2.33,
+      "movement_pct": 1.55,
       "is_sharp": false,
-      "snapshots": 4,
+      "snapshots": 5,
       "open_home": 2.58,
-      "ov_score": 76.6,
+      "ov_score": 76.5,
       "components": {
         "value": 40.0,
         "coherence": 30.0,
         "movement": 0.0,
-        "liquidity": 6.6
+        "liquidity": 6.5
       }
     },
-    "surprise_idx": 0.134,
-    "generated_at": "2026-12-16T15:51:07.769110"
+    "surprise_idx": 0.136,
+    "generated_at": "2026-12-17T11:29:44.748566"
   },
   {
     "league": "Serie A",
@@ -351,33 +351,33 @@
       "pp_label": "\ud83d\udd00 1-2",
       "pp_pct": 78.1
     },
-    "ov_score": 86.1,
+    "ov_score": 85.7,
     "ov_details": {
-      "pinnacle_1": 1.92,
+      "pinnacle_1": 1.93,
       "pinnacle_X": 3.62,
-      "pinnacle_2": 4.26,
-      "novig_1": 50.5,
-      "novig_X": 26.8,
-      "novig_2": 22.8,
-      "vig_pct": 3.18,
+      "pinnacle_2": 4.19,
+      "novig_1": 50.2,
+      "novig_X": 26.7,
+      "novig_2": 23.1,
+      "vig_pct": 3.3,
       "our_prob": 73.7,
-      "mkt_prob": 50.5,
-      "value_edge": 23.2,
+      "mkt_prob": 50.2,
+      "value_edge": 23.6,
       "market_favorite": "1",
-      "movement_pct": -4.02,
+      "movement_pct": -3.02,
       "is_sharp": false,
-      "snapshots": 3,
+      "snapshots": 4,
       "open_home": 1.99,
-      "ov_score": 86.1,
+      "ov_score": 85.7,
       "components": {
         "value": 40.0,
         "coherence": 30.0,
         "movement": 10.0,
-        "liquidity": 6.1
+        "liquidity": 5.7
       }
     },
-    "surprise_idx": 0.3,
-    "generated_at": "2026-12-16T15:51:08.331356"
+    "surprise_idx": 0.296,
+    "generated_at": "2026-12-17T11:29:45.836904"
   },
   {
     "league": "Serie A",
@@ -392,13 +392,13 @@
     "matchday": 16,
     "first_leg": null,
     "prediction": {
-      "home": 0.3652725972306252,
+      "home": 0.41527259723062515,
       "draw": 0.23342000000000002,
-      "away": 0.40130740276937477,
+      "away": 0.35130740276937483,
       "quantum_used": false,
       "goals_factor": 0.95,
-      "dc_1x": 0.5986925972306252,
-      "dc_x2": 0.6347274027693748,
+      "dc_1x": 0.6486925972306252,
+      "dc_x2": 0.5847274027693748,
       "dc_12": 0.76658,
       "over_25": 0.5208969951434486,
       "under_25": 0.47910300485655144,
@@ -409,15 +409,15 @@
       "btts_n": 0.4527754606482033,
       "xg_home": 1.15,
       "xg_away": 1.61,
-      "combo_label": "2+O1.5",
+      "combo_label": "1+O1.5",
       "combo_leg": "O1.5",
       "combo_prob": 0.762,
-      "combo_score": 0.3058,
+      "combo_score": 0.3164,
       "combo_certain": true,
-      "confidence": 0.233,
-      "raw_confidence": 0.233,
-      "best_out": "2",
-      "best_val": 0.40130740276937477
+      "confidence": 0.3959,
+      "raw_confidence": 0.3959,
+      "best_out": "1",
+      "best_val": 0.41527259723062515
     },
     "pp": {
       "pp_i_casa": 4.95,
@@ -427,33 +427,33 @@
       "pp_label": "\ud83d\udee1\ufe0f X2",
       "pp_pct": 36.2
     },
-    "ov_score": 61.6,
+    "ov_score": 36.3,
     "ov_details": {
       "pinnacle_1": 2.29,
-      "pinnacle_X": 3.39,
-      "pinnacle_2": 3.35,
+      "pinnacle_X": 3.4,
+      "pinnacle_2": 3.33,
       "novig_1": 42.4,
-      "novig_X": 28.6,
-      "novig_2": 29.0,
-      "vig_pct": 3.02,
-      "our_prob": 40.1,
-      "mkt_prob": 29.0,
-      "value_edge": 11.2,
+      "novig_X": 28.5,
+      "novig_2": 29.1,
+      "vig_pct": 3.11,
+      "our_prob": 41.5,
+      "mkt_prob": 42.4,
+      "value_edge": -0.8,
       "market_favorite": "1",
-      "movement_pct": 0.0,
+      "movement_pct": 0.88,
       "is_sharp": false,
-      "snapshots": 3,
+      "snapshots": 4,
       "open_home": 2.27,
-      "ov_score": 61.6,
+      "ov_score": 36.3,
       "components": {
-        "value": 40.0,
-        "coherence": 15.0,
+        "value": 0.0,
+        "coherence": 30.0,
         "movement": 0.0,
-        "liquidity": 6.6
+        "liquidity": 6.3
       }
     },
     "surprise_idx": 0.201,
-    "generated_at": "2026-12-16T15:51:09.115157"
+    "generated_at": "2026-12-17T11:29:46.703902"
   },
   {
     "league": "Serie A",
@@ -503,33 +503,33 @@
       "pp_label": "\ud83d\udd00 1-2",
       "pp_pct": 69.4
     },
-    "ov_score": 76.2,
+    "ov_score": 76.3,
     "ov_details": {
       "pinnacle_1": 2.08,
-      "pinnacle_X": 3.2,
-      "pinnacle_2": 4.2,
+      "pinnacle_X": 3.21,
+      "pinnacle_2": 4.19,
       "novig_1": 46.6,
-      "novig_X": 30.3,
-      "novig_2": 23.1,
-      "vig_pct": 3.14,
+      "novig_X": 30.2,
+      "novig_2": 23.2,
+      "vig_pct": 3.1,
       "our_prob": 56.6,
       "mkt_prob": 46.6,
-      "value_edge": 10.0,
+      "value_edge": 9.9,
       "market_favorite": "1",
-      "movement_pct": 1.46,
+      "movement_pct": 0.97,
       "is_sharp": false,
-      "snapshots": 3,
+      "snapshots": 4,
       "open_home": 2.06,
-      "ov_score": 76.2,
+      "ov_score": 76.3,
       "components": {
         "value": 40.0,
         "coherence": 30.0,
         "movement": 0.0,
-        "liquidity": 6.2
+        "liquidity": 6.3
       }
     },
     "surprise_idx": 0.252,
-    "generated_at": "2026-12-16T15:51:09.930026"
+    "generated_at": "2026-12-17T11:29:47.338156"
   },
   {
     "league": "Serie A",
@@ -594,7 +594,7 @@
       "market_favorite": "1",
       "movement_pct": -0.86,
       "is_sharp": false,
-      "snapshots": 2,
+      "snapshots": 3,
       "open_home": 2.32,
       "ov_score": 76.5,
       "components": {
@@ -605,7 +605,7 @@
       }
     },
     "surprise_idx": 0.199,
-    "generated_at": "2026-12-16T15:51:10.711770"
+    "generated_at": "2026-12-17T11:29:48.129931"
   },
   {
     "league": "Serie A",
@@ -655,33 +655,33 @@
       "pp_label": "\ud83d\udd00 1-2",
       "pp_pct": 72.9
     },
-    "ov_score": 76.1,
+    "ov_score": 78.3,
     "ov_details": {
-      "pinnacle_1": 2.33,
-      "pinnacle_X": 3.08,
-      "pinnacle_2": 3.6,
-      "novig_1": 41.6,
-      "novig_X": 31.5,
+      "pinnacle_1": 2.34,
+      "pinnacle_X": 3.06,
+      "pinnacle_2": 3.61,
+      "novig_1": 41.4,
+      "novig_X": 31.7,
       "novig_2": 26.9,
-      "vig_pct": 3.16,
+      "vig_pct": 3.12,
       "our_prob": 54.7,
-      "mkt_prob": 41.6,
-      "value_edge": 13.1,
+      "mkt_prob": 41.4,
+      "value_edge": 13.2,
       "market_favorite": "1",
-      "movement_pct": 2.64,
+      "movement_pct": 3.08,
       "is_sharp": false,
-      "snapshots": 2,
+      "snapshots": 3,
       "open_home": 2.27,
-      "ov_score": 76.1,
+      "ov_score": 78.3,
       "components": {
         "value": 40.0,
         "coherence": 30.0,
-        "movement": 0.0,
-        "liquidity": 6.1
+        "movement": 2.0,
+        "liquidity": 6.3
       }
     },
-    "surprise_idx": 0.192,
-    "generated_at": "2026-12-16T15:51:11.541279"
+    "surprise_idx": 0.189,
+    "generated_at": "2026-12-17T11:29:48.680417"
   },
   {
     "league": "Serie A",
@@ -696,13 +696,13 @@
     "matchday": 16,
     "first_leg": null,
     "prediction": {
-      "home": 0.5375909941533232,
+      "home": 0.4875909941533232,
       "draw": 0.2499,
-      "away": 0.21250900584667676,
+      "away": 0.2625090058466768,
       "quantum_used": false,
       "goals_factor": 0.95,
-      "dc_1x": 0.7874909941533232,
-      "dc_x2": 0.46240900584667677,
+      "dc_1x": 0.7374909941533232,
+      "dc_x2": 0.5124090058466768,
       "dc_12": 0.7501,
       "over_25": 0.6022903918630658,
       "under_25": 0.39770960813693423,
@@ -716,12 +716,12 @@
       "combo_label": "1+BTTS",
       "combo_leg": "BTTS",
       "combo_prob": 0.6226,
-      "combo_score": 0.3347,
+      "combo_score": 0.3036,
       "combo_certain": true,
-      "confidence": 0.4072,
-      "raw_confidence": 0.4072,
+      "confidence": 0.388,
+      "raw_confidence": 0.388,
       "best_out": "1",
-      "best_val": 0.5375909941533232
+      "best_val": 0.4875909941533232
     },
     "pp": {
       "pp_i_casa": 7.2,
@@ -731,33 +731,33 @@
       "pp_label": "\ud83d\udee1\ufe0f 1X",
       "pp_pct": 60.6
     },
-    "ov_score": 61.5,
+    "ov_score": 77.0,
     "ov_details": {
-      "pinnacle_1": 2.76,
-      "pinnacle_X": 4.03,
-      "pinnacle_2": 2.38,
-      "novig_1": 35.2,
-      "novig_X": 24.1,
-      "novig_2": 40.8,
-      "vig_pct": 3.06,
-      "our_prob": 53.8,
-      "mkt_prob": 35.2,
-      "value_edge": 18.6,
+      "pinnacle_1": 2.57,
+      "pinnacle_X": 3.99,
+      "pinnacle_2": 2.55,
+      "novig_1": 37.7,
+      "novig_X": 24.3,
+      "novig_2": 38.0,
+      "vig_pct": 3.19,
+      "our_prob": 48.8,
+      "mkt_prob": 37.7,
+      "value_edge": 11.0,
       "market_favorite": "2",
-      "movement_pct": -0.72,
+      "movement_pct": -7.55,
       "is_sharp": false,
-      "snapshots": 2,
+      "snapshots": 3,
       "open_home": 2.78,
-      "ov_score": 61.5,
+      "ov_score": 77.0,
       "components": {
         "value": 40.0,
         "coherence": 15.0,
-        "movement": 0.0,
-        "liquidity": 6.5
+        "movement": 16.0,
+        "liquidity": 6.0
       }
     },
-    "surprise_idx": 0.114,
-    "generated_at": "2026-12-16T15:51:12.287381"
+    "surprise_idx": 0.144,
+    "generated_at": "2026-12-17T11:29:49.484169"
   },
   {
     "league": "Premier League",
@@ -807,33 +807,33 @@
       "pp_label": "\u2696\ufe0f FISSA X",
       "pp_pct": 44.6
     },
-    "ov_score": 38.4,
+    "ov_score": 37.6,
     "ov_details": {
-      "pinnacle_1": 1.97,
+      "pinnacle_1": 1.96,
       "pinnacle_X": 3.91,
       "pinnacle_2": 3.74,
-      "novig_1": 49.2,
+      "novig_1": 49.4,
       "novig_X": 24.8,
       "novig_2": 25.9,
-      "vig_pct": 3.07,
+      "vig_pct": 3.33,
       "our_prob": 43.0,
-      "mkt_prob": 49.2,
-      "value_edge": -6.3,
+      "mkt_prob": 49.4,
+      "value_edge": -6.4,
       "market_favorite": "1",
-      "movement_pct": 3.17,
+      "movement_pct": 3.7,
       "is_sharp": false,
-      "snapshots": 4,
+      "snapshots": 5,
       "open_home": 1.89,
-      "ov_score": 38.4,
+      "ov_score": 37.6,
       "components": {
         "value": 0.0,
         "coherence": 30.0,
         "movement": 2.0,
-        "liquidity": 6.4
+        "liquidity": 5.6
       }
     },
     "surprise_idx": 0.207,
-    "generated_at": "2026-12-16T15:51:34.818942"
+    "generated_at": "2026-12-17T11:30:12.903722"
   },
   {
     "league": "Premier League",
@@ -883,33 +883,33 @@
       "pp_label": "\ud83d\udee1\ufe0f 1X",
       "pp_pct": 59.3
     },
-    "ov_score": 67.4,
+    "ov_score": 68.9,
     "ov_details": {
-      "pinnacle_1": 1.83,
-      "pinnacle_X": 3.82,
-      "pinnacle_2": 4.44,
-      "novig_1": 52.9,
-      "novig_X": 25.3,
-      "novig_2": 21.8,
-      "vig_pct": 3.35,
+      "pinnacle_1": 1.84,
+      "pinnacle_X": 3.77,
+      "pinnacle_2": 4.45,
+      "novig_1": 52.6,
+      "novig_X": 25.7,
+      "novig_2": 21.7,
+      "vig_pct": 3.34,
       "our_prob": 59.3,
-      "mkt_prob": 52.9,
-      "value_edge": 6.4,
+      "mkt_prob": 52.6,
+      "value_edge": 6.7,
       "market_favorite": "1",
-      "movement_pct": 1.1,
+      "movement_pct": 1.66,
       "is_sharp": false,
-      "snapshots": 4,
+      "snapshots": 5,
       "open_home": 1.81,
-      "ov_score": 67.4,
+      "ov_score": 68.9,
       "components": {
-        "value": 31.9,
+        "value": 33.3,
         "coherence": 30.0,
         "movement": 0.0,
         "liquidity": 5.5
       }
     },
-    "surprise_idx": 0.192,
-    "generated_at": "2026-12-16T15:51:35.585536"
+    "surprise_idx": 0.187,
+    "generated_at": "2026-12-17T11:30:13.429063"
   },
   {
     "league": "Premier League",
@@ -959,33 +959,33 @@
       "pp_label": "\u2696\ufe0f FISSA X",
       "pp_pct": 54.7
     },
-    "ov_score": 34.8,
+    "ov_score": 34.7,
     "ov_details": {
       "pinnacle_1": 1.25,
-      "pinnacle_X": 7.09,
-      "pinnacle_2": 9.95,
+      "pinnacle_X": 7.08,
+      "pinnacle_2": 9.93,
       "novig_1": 76.8,
-      "novig_X": 13.5,
+      "novig_X": 13.6,
       "novig_2": 9.7,
-      "vig_pct": 4.15,
+      "vig_pct": 4.19,
       "our_prob": 60.3,
       "mkt_prob": 76.8,
       "value_edge": -16.5,
       "market_favorite": "1",
       "movement_pct": 5.04,
       "is_sharp": false,
-      "snapshots": 4,
+      "snapshots": 5,
       "open_home": 1.19,
-      "ov_score": 34.8,
+      "ov_score": 34.7,
       "components": {
         "value": 0.0,
         "coherence": 30.0,
         "movement": 2.0,
-        "liquidity": 2.8
+        "liquidity": 2.7
       }
     },
-    "surprise_idx": 0.329,
-    "generated_at": "2026-12-16T15:51:36.308013"
+    "surprise_idx": 0.327,
+    "generated_at": "2026-12-17T11:30:13.968211"
   },
   {
     "league": "Premier League",
@@ -1000,14 +1000,14 @@
     "matchday": 16,
     "first_leg": null,
     "prediction": {
-      "home": 0.6190014651323716,
-      "draw": 0.3323247990012544,
-      "away": 0.048673735866373885,
+      "home": 0.5858680447621106,
+      "draw": 0.3413800000000001,
+      "away": 0.0727519552378893,
       "quantum_used": false,
       "goals_factor": 1.1,
-      "dc_1x": 0.951326264133626,
-      "dc_x2": 0.38099853486762825,
-      "dc_12": 0.6676752009987456,
+      "dc_1x": 0.9272480447621108,
+      "dc_x2": 0.41413195523788937,
+      "dc_12": 0.65862,
       "over_25": 0.4819469258961949,
       "under_25": 0.5180530741038051,
       "over_15": 0.7329,
@@ -1020,12 +1020,12 @@
       "combo_label": "1+U3.5",
       "combo_leg": "U3.5",
       "combo_prob": 0.7357,
-      "combo_score": 0.4554,
+      "combo_score": 0.431,
       "combo_certain": true,
-      "confidence": 0.2209,
-      "raw_confidence": 0.2209,
+      "confidence": 0.2285,
+      "raw_confidence": 0.2285,
       "best_out": "1",
-      "best_val": 0.6190014651323716
+      "best_val": 0.5858680447621106
     },
     "pp": {
       "pp_i_casa": 7.5,
@@ -1044,13 +1044,13 @@
       "novig_X": 19.4,
       "novig_2": 12.0,
       "vig_pct": 3.34,
-      "our_prob": 61.9,
+      "our_prob": 58.6,
       "mkt_prob": 68.6,
-      "value_edge": -6.7,
+      "value_edge": -10.0,
       "market_favorite": "1",
-      "movement_pct": -2.78,
+      "movement_pct": -2.08,
       "is_sharp": false,
-      "snapshots": 4,
+      "snapshots": 5,
       "open_home": 1.44,
       "ov_score": 45.5,
       "components": {
@@ -1060,8 +1060,8 @@
         "liquidity": 5.5
       }
     },
-    "surprise_idx": 0.254,
-    "generated_at": "2026-12-16T15:51:36.870902"
+    "surprise_idx": 0.26,
+    "generated_at": "2026-12-17T11:30:14.669379"
   },
   {
     "league": "Premier League",
@@ -1111,33 +1111,33 @@
       "pp_label": "\ud83d\udee1\ufe0f 1X",
       "pp_pct": 59.1
     },
-    "ov_score": 75.6,
+    "ov_score": 77.4,
     "ov_details": {
-      "pinnacle_1": 1.9,
-      "pinnacle_X": 4.01,
-      "pinnacle_2": 3.89,
-      "novig_1": 51.0,
-      "novig_X": 24.1,
-      "novig_2": 24.9,
-      "vig_pct": 3.28,
+      "pinnacle_1": 1.84,
+      "pinnacle_X": 4.07,
+      "pinnacle_2": 4.13,
+      "novig_1": 52.7,
+      "novig_X": 23.8,
+      "novig_2": 23.5,
+      "vig_pct": 3.13,
       "our_prob": 58.9,
-      "mkt_prob": 51.0,
-      "value_edge": 8.0,
+      "mkt_prob": 52.7,
+      "value_edge": 6.2,
       "market_favorite": "1",
-      "movement_pct": 0.0,
+      "movement_pct": -3.66,
       "is_sharp": false,
-      "snapshots": 3,
+      "snapshots": 4,
       "open_home": 1.91,
-      "ov_score": 75.6,
+      "ov_score": 77.4,
       "components": {
-        "value": 39.8,
+        "value": 31.1,
         "coherence": 30.0,
-        "movement": 0.0,
-        "liquidity": 5.7
+        "movement": 10.0,
+        "liquidity": 6.2
       }
     },
-    "surprise_idx": 0.211,
-    "generated_at": "2026-12-16T15:51:37.663687"
+    "surprise_idx": 0.215,
+    "generated_at": "2026-12-17T11:30:15.255692"
   },
   {
     "league": "Premier League",
@@ -1200,9 +1200,9 @@
       "mkt_prob": 73.2,
       "value_edge": -7.9,
       "market_favorite": "1",
-      "movement_pct": 0.0,
+      "movement_pct": -0.75,
       "is_sharp": false,
-      "snapshots": 3,
+      "snapshots": 4,
       "open_home": 1.33,
       "ov_score": 34.9,
       "components": {
@@ -1213,7 +1213,7 @@
       }
     },
     "surprise_idx": 0.488,
-    "generated_at": "2026-12-16T15:51:38.435702"
+    "generated_at": "2026-12-17T11:30:15.884199"
   },
   {
     "league": "Premier League",
@@ -1276,9 +1276,9 @@
       "mkt_prob": 45.1,
       "value_edge": 8.2,
       "market_favorite": "1",
-      "movement_pct": 4.9,
+      "movement_pct": 5.39,
       "is_sharp": false,
-      "snapshots": 3,
+      "snapshots": 4,
       "open_home": 2.04,
       "ov_score": 78.6,
       "components": {
@@ -1289,7 +1289,7 @@
       }
     },
     "surprise_idx": 0.164,
-    "generated_at": "2026-12-16T15:51:39.178388"
+    "generated_at": "2026-12-17T11:30:16.700395"
   },
   {
     "league": "Premier League",
@@ -1304,13 +1304,13 @@
     "matchday": 16,
     "first_leg": null,
     "prediction": {
-      "home": 0.5522893319756205,
+      "home": 0.5022893319756204,
       "draw": 0.3467200000000001,
-      "away": 0.10099066802437945,
+      "away": 0.1509906680243795,
       "quantum_used": false,
       "goals_factor": 1.1,
-      "dc_1x": 0.8990093319756205,
-      "dc_x2": 0.44771066802437953,
+      "dc_1x": 0.8490093319756205,
+      "dc_x2": 0.4977106680243796,
       "dc_12": 0.6532799999999999,
       "over_25": 0.5460119411701458,
       "under_25": 0.45398805882985416,
@@ -1321,15 +1321,15 @@
       "btts_n": 0.42896728977909004,
       "xg_home": 1.62,
       "xg_away": 1.24,
-      "combo_label": "1+O1.5",
+      "combo_label": "X+O1.5",
       "combo_leg": "O1.5",
       "combo_prob": 0.7798,
-      "combo_score": 0.4307,
+      "combo_score": 0.2704,
       "combo_certain": true,
-      "confidence": 0.2109,
-      "raw_confidence": 0.2109,
+      "confidence": 0.2151,
+      "raw_confidence": 0.2151,
       "best_out": "1",
-      "best_val": 0.5522893319756205
+      "best_val": 0.5022893319756204
     },
     "pp": {
       "pp_i_casa": 3.0,
@@ -1339,33 +1339,33 @@
       "pp_label": "\u2696\ufe0f FISSA X",
       "pp_pct": 56.4
     },
-    "ov_score": 78.6,
+    "ov_score": 78.2,
     "ov_details": {
       "pinnacle_1": 2.36,
       "pinnacle_X": 3.4,
-      "pinnacle_2": 3.2,
+      "pinnacle_2": 3.19,
       "novig_1": 41.1,
       "novig_X": 28.5,
-      "novig_2": 30.3,
-      "vig_pct": 3.03,
-      "our_prob": 55.2,
+      "novig_2": 30.4,
+      "vig_pct": 3.13,
+      "our_prob": 50.2,
       "mkt_prob": 41.1,
-      "value_edge": 14.1,
+      "value_edge": 9.1,
       "market_favorite": "1",
-      "movement_pct": 5.38,
+      "movement_pct": 5.83,
       "is_sharp": false,
-      "snapshots": 3,
+      "snapshots": 4,
       "open_home": 2.23,
-      "ov_score": 78.6,
+      "ov_score": 78.2,
       "components": {
         "value": 40.0,
         "coherence": 30.0,
         "movement": 2.0,
-        "liquidity": 6.6
+        "liquidity": 6.2
       }
     },
     "surprise_idx": 0.159,
-    "generated_at": "2026-12-16T15:51:39.951489"
+    "generated_at": "2026-12-17T11:30:17.494936"
   },
   {
     "league": "Premier League",
@@ -1380,14 +1380,14 @@
     "matchday": 16,
     "first_leg": null,
     "prediction": {
-      "home": 0.6959314854805206,
-      "draw": 0.2627907513625125,
-      "away": 0.04127776315696666,
+      "home": 0.6828398228033771,
+      "draw": 0.27410520092644725,
+      "away": 0.0430549762701758,
       "quantum_used": false,
       "goals_factor": 1.1,
-      "dc_1x": 0.9587222368430331,
-      "dc_x2": 0.30406851451947914,
-      "dc_12": 0.7372092486374873,
+      "dc_1x": 0.9569450237298243,
+      "dc_x2": 0.31716017719662304,
+      "dc_12": 0.7258947990735529,
       "over_25": 0.6122149921089827,
       "under_25": 0.38778500789101733,
       "over_15": 0.8238,
@@ -1400,12 +1400,12 @@
       "combo_label": "1+O1.5",
       "combo_leg": "O1.5",
       "combo_prob": 0.8238,
-      "combo_score": 0.5733,
+      "combo_score": 0.5626,
       "combo_certain": true,
-      "confidence": 0.2387,
-      "raw_confidence": 0.2387,
+      "confidence": 0.2505,
+      "raw_confidence": 0.2505,
       "best_out": "1",
-      "best_val": 0.6959314854805206
+      "best_val": 0.6828398228033771
     },
     "pp": {
       "pp_i_casa": 10.5,
@@ -1415,33 +1415,33 @@
       "pp_label": "\ud83c\udfaf FISSA 1",
       "pp_pct": 86.2
     },
-    "ov_score": 44.3,
+    "ov_score": 44.6,
     "ov_details": {
-      "pinnacle_1": 1.37,
-      "pinnacle_X": 5.5,
-      "pinnacle_2": 7.97,
-      "novig_1": 70.4,
-      "novig_X": 17.5,
-      "novig_2": 12.1,
-      "vig_pct": 3.72,
-      "our_prob": 69.6,
-      "mkt_prob": 70.4,
-      "value_edge": -0.8,
+      "pinnacle_1": 1.38,
+      "pinnacle_X": 5.49,
+      "pinnacle_2": 7.73,
+      "novig_1": 69.9,
+      "novig_X": 17.6,
+      "novig_2": 12.5,
+      "vig_pct": 3.62,
+      "our_prob": 68.3,
+      "mkt_prob": 69.9,
+      "value_edge": -1.7,
       "market_favorite": "1",
-      "movement_pct": -4.86,
+      "movement_pct": -4.17,
       "is_sharp": false,
-      "snapshots": 3,
+      "snapshots": 4,
       "open_home": 1.44,
-      "ov_score": 44.3,
+      "ov_score": 44.6,
       "components": {
         "value": 0.0,
         "coherence": 30.0,
         "movement": 10.0,
-        "liquidity": 4.3
+        "liquidity": 4.6
       }
     },
     "surprise_idx": 0.488,
-    "generated_at": "2026-12-16T15:51:40.704838"
+    "generated_at": "2026-12-17T11:30:18.047020"
   },
   {
     "league": "Premier League",
@@ -1456,13 +1456,13 @@
     "matchday": 16,
     "first_leg": null,
     "prediction": {
-      "home": 0.37882346855149374,
+      "home": 0.3288234685514936,
       "draw": 0.34912000000000004,
-      "away": 0.2720565314485062,
+      "away": 0.3220565314485064,
       "quantum_used": false,
       "goals_factor": 1.1,
-      "dc_1x": 0.7279434685514938,
-      "dc_x2": 0.6211765314485063,
+      "dc_1x": 0.6779434685514936,
+      "dc_x2": 0.6711765314485064,
       "dc_12": 0.6508799999999999,
       "over_25": 0.8148577142617279,
       "under_25": 0.18514228573827207,
@@ -1478,10 +1478,10 @@
       "combo_prob": 0.9337,
       "combo_score": 0.326,
       "combo_certain": true,
-      "confidence": 0.1436,
-      "raw_confidence": 0.1436,
-      "best_out": "1",
-      "best_val": 0.37882346855149374
+      "confidence": 0.152,
+      "raw_confidence": 0.152,
+      "best_out": "X",
+      "best_val": 0.34912000000000004
     },
     "pp": {
       "pp_i_casa": 6.75,
@@ -1491,7 +1491,7 @@
       "pp_label": "\ud83d\udd00 1-2",
       "pp_pct": 32.4
     },
-    "ov_score": 35.9,
+    "ov_score": 60.9,
     "ov_details": {
       "pinnacle_1": 2.03,
       "pinnacle_X": 3.9,
@@ -1500,24 +1500,24 @@
       "novig_X": 24.8,
       "novig_2": 27.4,
       "vig_pct": 3.23,
-      "our_prob": 37.9,
-      "mkt_prob": 47.7,
-      "value_edge": -9.8,
+      "our_prob": 34.9,
+      "mkt_prob": 24.8,
+      "value_edge": 10.1,
       "market_favorite": "1",
       "movement_pct": 1.5,
       "is_sharp": false,
-      "snapshots": 2,
+      "snapshots": 3,
       "open_home": 2.0,
-      "ov_score": 35.9,
+      "ov_score": 60.9,
       "components": {
-        "value": 0.0,
-        "coherence": 30.0,
+        "value": 40.0,
+        "coherence": 15.0,
         "movement": 0.0,
         "liquidity": 5.9
       }
     },
     "surprise_idx": 0.203,
-    "generated_at": "2026-12-16T15:51:41.465528"
+    "generated_at": "2026-12-17T11:30:18.665395"
   },
   {
     "league": "La Liga",
@@ -1554,8 +1554,8 @@
       "combo_prob": 0.8497,
       "combo_score": 0.4649,
       "combo_certain": true,
-      "confidence": 0.4814,
-      "raw_confidence": 0.4814,
+      "confidence": 0.5146,
+      "raw_confidence": 0.5146,
       "best_out": "1",
       "best_val": 0.5471596949469313
     },
@@ -1582,7 +1582,7 @@
       "market_favorite": "1",
       "movement_pct": 2.63,
       "is_sharp": false,
-      "snapshots": 4,
+      "snapshots": 5,
       "open_home": 1.52,
       "ov_score": 35.7,
       "components": {
@@ -1593,7 +1593,7 @@
       }
     },
     "surprise_idx": 0.44,
-    "generated_at": "2026-12-16T15:52:03.647785"
+    "generated_at": "2026-12-17T11:30:41.296056"
   },
   {
     "league": "La Liga",
@@ -1643,33 +1643,33 @@
       "pp_label": "\ud83d\udd00 1-2",
       "pp_pct": 30.3
     },
-    "ov_score": 66.6,
+    "ov_score": 72.2,
     "ov_details": {
-      "pinnacle_1": 2.17,
-      "pinnacle_X": 3.42,
-      "pinnacle_2": 3.62,
-      "novig_1": 44.8,
-      "novig_X": 28.4,
-      "novig_2": 26.8,
-      "vig_pct": 2.95,
+      "pinnacle_1": 2.13,
+      "pinnacle_X": 3.43,
+      "pinnacle_2": 3.7,
+      "novig_1": 45.5,
+      "novig_X": 28.3,
+      "novig_2": 26.2,
+      "vig_pct": 3.13,
       "our_prob": 50.7,
-      "mkt_prob": 44.8,
-      "value_edge": 6.0,
+      "mkt_prob": 45.5,
+      "value_edge": 5.2,
       "market_favorite": "1",
-      "movement_pct": -1.81,
+      "movement_pct": -3.62,
       "is_sharp": false,
-      "snapshots": 4,
+      "snapshots": 5,
       "open_home": 2.21,
-      "ov_score": 66.6,
+      "ov_score": 72.2,
       "components": {
-        "value": 29.8,
+        "value": 26.0,
         "coherence": 30.0,
-        "movement": 0.0,
-        "liquidity": 6.8
+        "movement": 10.0,
+        "liquidity": 6.2
       }
     },
-    "surprise_idx": 0.231,
-    "generated_at": "2026-12-16T15:52:04.424249"
+    "surprise_idx": 0.239,
+    "generated_at": "2026-12-17T11:30:41.835341"
   },
   {
     "league": "La Liga",
@@ -1684,13 +1684,13 @@
     "matchday": 17,
     "first_leg": null,
     "prediction": {
-      "home": 0.23411580692721862,
+      "home": 0.28411580692721866,
       "draw": 0.28268000000000004,
-      "away": 0.4832041930727813,
+      "away": 0.43320419307278124,
       "quantum_used": false,
       "goals_factor": 1.0,
-      "dc_1x": 0.5167958069272187,
-      "dc_x2": 0.7658841930727813,
+      "dc_1x": 0.5667958069272188,
+      "dc_x2": 0.7158841930727813,
       "dc_12": 0.71732,
       "over_25": 0.4066112751138602,
       "under_25": 0.5933887248861398,
@@ -1706,10 +1706,10 @@
       "combo_prob": 0.7973,
       "combo_score": 0.2254,
       "combo_certain": true,
-      "confidence": 0.3046,
-      "raw_confidence": 0.3046,
+      "confidence": 0.3129,
+      "raw_confidence": 0.3129,
       "best_out": "2",
-      "best_val": 0.4832041930727813
+      "best_val": 0.43320419307278124
     },
     "pp": {
       "pp_i_casa": 8.4,
@@ -1719,33 +1719,33 @@
       "pp_label": "\u2696\ufe0f FISSA X",
       "pp_pct": 51.7
     },
-    "ov_score": 68.3,
+    "ov_score": 43.1,
     "ov_details": {
-      "pinnacle_1": 3.12,
+      "pinnacle_1": 3.1,
       "pinnacle_X": 3.67,
       "pinnacle_2": 2.29,
-      "novig_1": 31.1,
-      "novig_X": 26.5,
-      "novig_2": 42.4,
-      "vig_pct": 2.97,
-      "our_prob": 48.3,
-      "mkt_prob": 42.4,
-      "value_edge": 5.9,
+      "novig_1": 31.3,
+      "novig_X": 26.4,
+      "novig_2": 42.3,
+      "vig_pct": 3.17,
+      "our_prob": 43.3,
+      "mkt_prob": 42.3,
+      "value_edge": 1.0,
       "market_favorite": "2",
-      "movement_pct": 10.25,
+      "movement_pct": 9.54,
       "is_sharp": false,
-      "snapshots": 4,
+      "snapshots": 5,
       "open_home": 2.83,
-      "ov_score": 68.3,
+      "ov_score": 43.1,
       "components": {
-        "value": 29.6,
+        "value": 5.0,
         "coherence": 30.0,
         "movement": 2.0,
-        "liquidity": 6.8
+        "liquidity": 6.1
       }
     },
-    "surprise_idx": 0.111,
-    "generated_at": "2026-12-16T15:52:05.150385"
+    "surprise_idx": 0.108,
+    "generated_at": "2026-12-17T11:30:42.400290"
   },
   {
     "league": "La Liga",
@@ -1760,14 +1760,14 @@
     "matchday": 17,
     "first_leg": null,
     "prediction": {
-      "home": 0.774315348220753,
-      "draw": 0.18715613296962416,
-      "away": 0.03852851880962289,
+      "home": 0.7665766312072516,
+      "draw": 0.19357370872843052,
+      "away": 0.03984966006431787,
       "quantum_used": false,
       "goals_factor": 1.0,
-      "dc_1x": 0.9614714811903772,
-      "dc_x2": 0.22568465177924704,
-      "dc_12": 0.8128438670303759,
+      "dc_1x": 0.9601503399356821,
+      "dc_x2": 0.2334233687927484,
+      "dc_12": 0.8064262912715695,
       "over_25": 0.841046846149426,
       "under_25": 0.15895315385057396,
       "over_15": 0.9453,
@@ -1780,12 +1780,12 @@
       "combo_label": "1+BTTS",
       "combo_leg": "BTTS",
       "combo_prob": 0.7613,
-      "combo_score": 0.5895,
+      "combo_score": 0.5836,
       "combo_certain": true,
-      "confidence": 0.5307,
-      "raw_confidence": 0.5307,
+      "confidence": 0.5599,
+      "raw_confidence": 0.5599,
       "best_out": "1",
-      "best_val": 0.774315348220753
+      "best_val": 0.7665766312072516
     },
     "pp": {
       "pp_i_casa": 10.95,
@@ -1795,33 +1795,33 @@
       "pp_label": "\ud83d\udd00 1-2",
       "pp_pct": 65.4
     },
-    "ov_score": 35.7,
+    "ov_score": 35.6,
     "ov_details": {
       "pinnacle_1": 1.13,
-      "pinnacle_X": 10.97,
-      "pinnacle_2": 17.65,
+      "pinnacle_X": 10.94,
+      "pinnacle_2": 17.6,
       "novig_1": 85.7,
       "novig_X": 8.8,
       "novig_2": 5.5,
-      "vig_pct": 3.28,
-      "our_prob": 77.4,
+      "vig_pct": 3.32,
+      "our_prob": 76.7,
       "mkt_prob": 85.7,
-      "value_edge": -8.3,
+      "value_edge": -9.0,
       "market_favorite": "1",
-      "movement_pct": 0.0,
+      "movement_pct": 0.89,
       "is_sharp": false,
-      "snapshots": 4,
+      "snapshots": 5,
       "open_home": 1.12,
-      "ov_score": 35.7,
+      "ov_score": 35.6,
       "components": {
         "value": 0.0,
         "coherence": 30.0,
         "movement": 0.0,
-        "liquidity": 5.7
+        "liquidity": 5.6
       }
     },
     "surprise_idx": 0.488,
-    "generated_at": "2026-12-16T15:52:05.920023"
+    "generated_at": "2026-12-17T11:30:42.968854"
   },
   {
     "league": "La Liga",
@@ -1858,8 +1858,8 @@
       "combo_prob": 0.7917,
       "combo_score": 0.5348,
       "combo_certain": true,
-      "confidence": 0.5264,
-      "raw_confidence": 0.5264,
+      "confidence": 0.5597,
+      "raw_confidence": 0.5597,
       "best_out": "1",
       "best_val": 0.6754681739223962
     },
@@ -1871,33 +1871,33 @@
       "pp_label": "\ud83d\udee1\ufe0f 1X",
       "pp_pct": 61.0
     },
-    "ov_score": 76.9,
+    "ov_score": 80.9,
     "ov_details": {
-      "pinnacle_1": 1.58,
-      "pinnacle_X": 4.43,
-      "pinnacle_2": 5.62,
-      "novig_1": 61.1,
-      "novig_X": 21.8,
-      "novig_2": 17.2,
-      "vig_pct": 3.66,
+      "pinnacle_1": 1.6,
+      "pinnacle_X": 4.4,
+      "pinnacle_2": 5.54,
+      "novig_1": 60.5,
+      "novig_X": 22.0,
+      "novig_2": 17.5,
+      "vig_pct": 3.28,
       "our_prob": 67.5,
-      "mkt_prob": 61.1,
-      "value_edge": 6.5,
+      "mkt_prob": 60.5,
+      "value_edge": 7.0,
       "market_favorite": "1",
-      "movement_pct": -3.64,
+      "movement_pct": -3.03,
       "is_sharp": false,
-      "snapshots": 3,
+      "snapshots": 4,
       "open_home": 1.65,
-      "ov_score": 76.9,
+      "ov_score": 80.9,
       "components": {
-        "value": 32.4,
+        "value": 35.1,
         "coherence": 30.0,
         "movement": 10.0,
-        "liquidity": 4.5
+        "liquidity": 5.7
       }
     },
-    "surprise_idx": 0.428,
-    "generated_at": "2026-12-16T15:52:06.475210"
+    "surprise_idx": 0.421,
+    "generated_at": "2026-12-17T11:30:43.514919"
   },
   {
     "league": "La Liga",
@@ -1947,33 +1947,33 @@
       "pp_label": "\ud83d\udee1\ufe0f X2",
       "pp_pct": 36.7
     },
-    "ov_score": 52.9,
+    "ov_score": 53.6,
     "ov_details": {
-      "pinnacle_1": 4.26,
-      "pinnacle_X": 3.62,
-      "pinnacle_2": 1.92,
-      "novig_1": 22.8,
-      "novig_X": 26.8,
-      "novig_2": 50.5,
-      "vig_pct": 3.18,
+      "pinnacle_1": 4.27,
+      "pinnacle_X": 3.65,
+      "pinnacle_2": 1.91,
+      "novig_1": 22.7,
+      "novig_X": 26.6,
+      "novig_2": 50.7,
+      "vig_pct": 3.17,
       "our_prob": 53.8,
-      "mkt_prob": 50.5,
-      "value_edge": 3.4,
+      "mkt_prob": 50.7,
+      "value_edge": 3.1,
       "market_favorite": "2",
-      "movement_pct": 2.42,
+      "movement_pct": 3.39,
       "is_sharp": false,
-      "snapshots": 3,
+      "snapshots": 4,
       "open_home": 4.13,
-      "ov_score": 52.9,
+      "ov_score": 53.6,
       "components": {
-        "value": 16.8,
+        "value": 15.5,
         "coherence": 30.0,
-        "movement": 0.0,
+        "movement": 2.0,
         "liquidity": 6.1
       }
     },
-    "surprise_idx": 0.211,
-    "generated_at": "2026-12-16T15:52:07.170129"
+    "surprise_idx": 0.212,
+    "generated_at": "2026-12-17T11:30:44.088975"
   },
   {
     "league": "La Liga",
@@ -1988,13 +1988,13 @@
     "matchday": 17,
     "first_leg": null,
     "prediction": {
-      "home": 0.39783694604266034,
+      "home": 0.4478369460426604,
       "draw": 0.30490000000000006,
-      "away": 0.29726305395733965,
+      "away": 0.2472630539573396,
       "quantum_used": false,
       "goals_factor": 1.0,
-      "dc_1x": 0.7027369460426605,
-      "dc_x2": 0.6021630539573397,
+      "dc_1x": 0.7527369460426605,
+      "dc_x2": 0.5521630539573397,
       "dc_12": 0.6951,
       "over_25": 0.34091107686044064,
       "under_25": 0.6590889231395594,
@@ -2010,10 +2010,10 @@
       "combo_prob": 0.8452,
       "combo_score": 0.2577,
       "combo_certain": true,
-      "confidence": 0.3807,
-      "raw_confidence": 0.3807,
+      "confidence": 0.4306,
+      "raw_confidence": 0.4306,
       "best_out": "1",
-      "best_val": 0.39783694604266034
+      "best_val": 0.4478369460426604
     },
     "pp": {
       "pp_i_casa": 4.5,
@@ -2023,33 +2023,33 @@
       "pp_label": "\ud83d\udee1\ufe0f 1X",
       "pp_pct": 59.7
     },
-    "ov_score": 39.0,
+    "ov_score": 64.8,
     "ov_details": {
-      "pinnacle_1": 2.47,
-      "pinnacle_X": 3.16,
-      "pinnacle_2": 3.24,
-      "novig_1": 39.3,
-      "novig_X": 30.7,
+      "pinnacle_1": 2.48,
+      "pinnacle_X": 3.15,
+      "pinnacle_2": 3.23,
+      "novig_1": 39.1,
+      "novig_X": 30.8,
       "novig_2": 30.0,
-      "vig_pct": 3.0,
-      "our_prob": 39.8,
-      "mkt_prob": 39.3,
-      "value_edge": 0.5,
+      "vig_pct": 3.03,
+      "our_prob": 44.8,
+      "mkt_prob": 39.1,
+      "value_edge": 5.6,
       "market_favorite": "1",
-      "movement_pct": 1.65,
+      "movement_pct": 2.48,
       "is_sharp": false,
-      "snapshots": 3,
+      "snapshots": 4,
       "open_home": 2.42,
-      "ov_score": 39.0,
+      "ov_score": 64.8,
       "components": {
-        "value": 2.4,
+        "value": 28.2,
         "coherence": 30.0,
         "movement": 0.0,
-        "liquidity": 6.7
+        "liquidity": 6.6
       }
     },
-    "surprise_idx": 0.164,
-    "generated_at": "2026-12-16T15:52:07.737422"
+    "surprise_idx": 0.161,
+    "generated_at": "2026-12-17T11:30:44.623507"
   },
   {
     "league": "La Liga",
@@ -2099,33 +2099,33 @@
       "pp_label": "\ud83d\udee1\ufe0f X2",
       "pp_pct": 39.5
     },
-    "ov_score": 75.4,
+    "ov_score": 65.9,
     "ov_details": {
-      "pinnacle_1": 1.83,
-      "pinnacle_X": 3.66,
-      "pinnacle_2": 4.72,
-      "novig_1": 53.0,
-      "novig_X": 26.5,
-      "novig_2": 20.5,
-      "vig_pct": 3.15,
+      "pinnacle_1": 1.78,
+      "pinnacle_X": 3.73,
+      "pinnacle_2": 4.94,
+      "novig_1": 54.4,
+      "novig_X": 26.0,
+      "novig_2": 19.6,
+      "vig_pct": 3.23,
       "our_prob": 60.4,
-      "mkt_prob": 53.0,
-      "value_edge": 7.5,
+      "mkt_prob": 54.4,
+      "value_edge": 6.0,
       "market_favorite": "1",
-      "movement_pct": 3.39,
+      "movement_pct": 0.56,
       "is_sharp": false,
-      "snapshots": 3,
+      "snapshots": 4,
       "open_home": 1.77,
-      "ov_score": 75.4,
+      "ov_score": 65.9,
       "components": {
-        "value": 37.3,
+        "value": 30.0,
         "coherence": 30.0,
-        "movement": 2.0,
-        "liquidity": 6.2
+        "movement": 0.0,
+        "liquidity": 5.9
       }
     },
-    "surprise_idx": 0.33,
-    "generated_at": "2026-12-16T15:52:08.495265"
+    "surprise_idx": 0.347,
+    "generated_at": "2026-12-17T11:30:45.162469"
   },
   {
     "league": "La Liga",
@@ -2140,14 +2140,14 @@
     "matchday": 17,
     "first_leg": null,
     "prediction": {
-      "home": 0.11050781973613522,
+      "home": 0.06050781973613523,
       "draw": 0.25376000000000004,
-      "away": 0.6357321802638647,
+      "away": 0.6857321802638647,
       "quantum_used": false,
       "goals_factor": 1.0,
-      "dc_1x": 0.36426781973613526,
-      "dc_x2": 0.8894921802638647,
-      "dc_12": 0.7462399999999999,
+      "dc_1x": 0.31426781973613527,
+      "dc_x2": 0.9394921802638647,
+      "dc_12": 0.74624,
       "over_25": 0.548230132879908,
       "under_25": 0.45176986712009204,
       "over_15": 0.7814,
@@ -2160,12 +2160,12 @@
       "combo_label": "2+O1.5",
       "combo_leg": "O1.5",
       "combo_prob": 0.7814,
-      "combo_score": 0.4968,
+      "combo_score": 0.5358,
       "combo_certain": true,
-      "confidence": 0.4872,
-      "raw_confidence": 0.4872,
+      "confidence": 0.5371,
+      "raw_confidence": 0.5371,
       "best_out": "2",
-      "best_val": 0.6357321802638647
+      "best_val": 0.6857321802638647
     },
     "pp": {
       "pp_i_casa": 4.05,
@@ -2175,7 +2175,7 @@
       "pp_label": "\ud83c\udfaf FISSA 2",
       "pp_pct": 20.0
     },
-    "ov_score": 33.2,
+    "ov_score": 35.2,
     "ov_details": {
       "pinnacle_1": 10.84,
       "pinnacle_X": 6.75,
@@ -2184,24 +2184,24 @@
       "novig_X": 14.2,
       "novig_2": 76.9,
       "vig_pct": 4.04,
-      "our_prob": 63.6,
+      "our_prob": 68.6,
       "mkt_prob": 76.9,
-      "value_edge": -13.3,
+      "value_edge": -8.3,
       "market_favorite": "2",
-      "movement_pct": 0.21,
+      "movement_pct": 14.59,
       "is_sharp": false,
-      "snapshots": 2,
+      "snapshots": 3,
       "open_home": 9.46,
-      "ov_score": 33.2,
+      "ov_score": 35.2,
       "components": {
         "value": 0.0,
         "coherence": 30.0,
-        "movement": 0.0,
+        "movement": 2.0,
         "liquidity": 3.2
       }
     },
     "surprise_idx": 0.38,
-    "generated_at": "2026-12-16T15:52:09.261350"
+    "generated_at": "2026-12-17T11:30:45.712895"
   },
   {
     "league": "La Liga",
@@ -2251,33 +2251,33 @@
       "pp_label": "\u2696\ufe0f FISSA X",
       "pp_pct": 43.2
     },
-    "ov_score": 61.5,
+    "ov_score": 61.2,
     "ov_details": {
-      "pinnacle_1": 2.04,
+      "pinnacle_1": 2.03,
       "pinnacle_X": 3.83,
-      "pinnacle_2": 3.58,
-      "novig_1": 47.6,
+      "pinnacle_2": 3.6,
+      "novig_1": 47.8,
       "novig_X": 25.3,
-      "novig_2": 27.1,
-      "vig_pct": 3.06,
+      "novig_2": 26.9,
+      "vig_pct": 3.15,
       "our_prob": 43.4,
-      "mkt_prob": 27.1,
-      "value_edge": 16.3,
+      "mkt_prob": 26.9,
+      "value_edge": 16.5,
       "market_favorite": "1",
-      "movement_pct": 0.49,
+      "movement_pct": 0.0,
       "is_sharp": false,
-      "snapshots": 2,
+      "snapshots": 3,
       "open_home": 2.03,
-      "ov_score": 61.5,
+      "ov_score": 61.2,
       "components": {
         "value": 40.0,
         "coherence": 15.0,
         "movement": 0.0,
-        "liquidity": 6.5
+        "liquidity": 6.2
       }
     },
-    "surprise_idx": 0.264,
-    "generated_at": "2026-12-16T15:52:10.064245"
+    "surprise_idx": 0.267,
+    "generated_at": "2026-12-17T11:30:46.256056"
   },
   {
     "league": "Bundesliga",
@@ -2314,8 +2314,8 @@
       "combo_prob": 0.939,
       "combo_score": 0.6382,
       "combo_certain": true,
-      "confidence": 0.4158,
-      "raw_confidence": 0.4158,
+      "confidence": 0.4404,
+      "raw_confidence": 0.4404,
       "best_out": "1",
       "best_val": 0.6796125812164636
     },
@@ -2327,33 +2327,33 @@
       "pp_label": "\ud83d\udd00 1-2",
       "pp_pct": 73.3
     },
-    "ov_score": 36.5,
+    "ov_score": 37.0,
     "ov_details": {
-      "pinnacle_1": 1.33,
-      "pinnacle_X": 6.27,
-      "pinnacle_2": 7.99,
-      "novig_1": 72.5,
-      "novig_X": 15.4,
-      "novig_2": 12.1,
-      "vig_pct": 3.65,
+      "pinnacle_1": 1.34,
+      "pinnacle_X": 6.18,
+      "pinnacle_2": 7.87,
+      "novig_1": 72.1,
+      "novig_X": 15.6,
+      "novig_2": 12.3,
+      "vig_pct": 3.51,
       "our_prob": 68.0,
-      "mkt_prob": 72.5,
-      "value_edge": -4.6,
+      "mkt_prob": 72.1,
+      "value_edge": -4.1,
       "market_favorite": "1",
-      "movement_pct": 3.91,
+      "movement_pct": 4.69,
       "is_sharp": false,
-      "snapshots": 5,
+      "snapshots": 6,
       "open_home": 1.28,
-      "ov_score": 36.5,
+      "ov_score": 37.0,
       "components": {
         "value": 0.0,
         "coherence": 30.0,
         "movement": 2.0,
-        "liquidity": 4.5
+        "liquidity": 5.0
       }
     },
     "surprise_idx": 0.488,
-    "generated_at": "2026-12-16T15:52:32.014693"
+    "generated_at": "2026-12-17T11:31:08.417049"
   },
   {
     "league": "Bundesliga",
@@ -2406,7 +2406,7 @@
     "ov_score": null,
     "ov_details": {},
     "surprise_idx": 0.358,
-    "generated_at": "2026-12-16T15:52:32.379087"
+    "generated_at": "2026-12-17T11:31:08.599302"
   },
   {
     "league": "Bundesliga",
@@ -2421,14 +2421,14 @@
     "matchday": 14,
     "first_leg": null,
     "prediction": {
-      "home": 0.6095787521991807,
-      "draw": 0.29632000000000003,
-      "away": 0.0941012478008193,
+      "home": 0.6557108762260159,
+      "draw": 0.29458233182232335,
+      "away": 0.049706791951660924,
       "quantum_used": false,
       "goals_factor": 1.15,
-      "dc_1x": 0.9058987521991807,
-      "dc_x2": 0.3904212478008193,
-      "dc_12": 0.70368,
+      "dc_1x": 0.9502932080483393,
+      "dc_x2": 0.3442891237739843,
+      "dc_12": 0.7054176681776768,
       "over_25": 0.8355178236737637,
       "under_25": 0.1644821763262363,
       "over_15": 0.9429,
@@ -2441,12 +2441,12 @@
       "combo_label": "1+BTTS",
       "combo_leg": "BTTS",
       "combo_prob": 0.7511,
-      "combo_score": 0.4579,
+      "combo_score": 0.4925,
       "combo_certain": true,
-      "confidence": 0.3918,
-      "raw_confidence": 0.3918,
+      "confidence": 0.4327,
+      "raw_confidence": 0.4327,
       "best_out": "1",
-      "best_val": 0.6095787521991807
+      "best_val": 0.6557108762260159
     },
     "pp": {
       "pp_i_casa": 10.2,
@@ -2456,33 +2456,33 @@
       "pp_label": "\ud83d\udd00 1-2",
       "pp_pct": 77.5
     },
-    "ov_score": 45.7,
+    "ov_score": 36.5,
     "ov_details": {
       "pinnacle_1": 1.48,
-      "pinnacle_X": 5.53,
+      "pinnacle_X": 5.52,
       "pinnacle_2": 5.67,
       "novig_1": 65.4,
       "novig_X": 17.5,
       "novig_2": 17.1,
-      "vig_pct": 3.29,
-      "our_prob": 61.0,
+      "vig_pct": 3.32,
+      "our_prob": 65.6,
       "mkt_prob": 65.4,
-      "value_edge": -4.5,
+      "value_edge": 0.2,
       "market_favorite": "1",
-      "movement_pct": -2.65,
+      "movement_pct": -1.99,
       "is_sharp": false,
-      "snapshots": 4,
+      "snapshots": 5,
       "open_home": 1.51,
-      "ov_score": 45.7,
+      "ov_score": 36.5,
       "components": {
-        "value": 0.0,
+        "value": 0.9,
         "coherence": 30.0,
-        "movement": 10.0,
-        "liquidity": 5.7
+        "movement": 0.0,
+        "liquidity": 5.6
       }
     },
     "surprise_idx": 0.48,
-    "generated_at": "2026-12-16T15:52:32.732424"
+    "generated_at": "2026-12-17T11:31:09.172275"
   },
   {
     "league": "Bundesliga",
@@ -2535,7 +2535,7 @@
     "ov_score": null,
     "ov_details": {},
     "surprise_idx": 0.358,
-    "generated_at": "2026-12-16T15:52:32.889797"
+    "generated_at": "2026-12-17T11:31:09.356972"
   },
   {
     "league": "Bundesliga",
@@ -2585,33 +2585,33 @@
       "pp_label": "\ud83d\udd00 1-2",
       "pp_pct": 70.7
     },
-    "ov_score": 56.6,
+    "ov_score": 56.7,
     "ov_details": {
       "pinnacle_1": 1.63,
-      "pinnacle_X": 4.72,
-      "pinnacle_2": 4.76,
-      "novig_1": 59.2,
-      "novig_X": 20.5,
-      "novig_2": 20.3,
-      "vig_pct": 3.54,
+      "pinnacle_X": 4.74,
+      "pinnacle_2": 4.78,
+      "novig_1": 59.4,
+      "novig_X": 20.4,
+      "novig_2": 20.2,
+      "vig_pct": 3.37,
       "our_prob": 61.6,
-      "mkt_prob": 59.2,
-      "value_edge": 2.4,
+      "mkt_prob": 59.4,
+      "value_edge": 2.3,
       "market_favorite": "1",
       "movement_pct": -4.68,
       "is_sharp": false,
-      "snapshots": 4,
+      "snapshots": 5,
       "open_home": 1.71,
-      "ov_score": 56.6,
+      "ov_score": 56.7,
       "components": {
-        "value": 11.8,
+        "value": 11.3,
         "coherence": 30.0,
         "movement": 10.0,
-        "liquidity": 4.9
+        "liquidity": 5.4
       }
     },
-    "surprise_idx": 0.405,
-    "generated_at": "2026-12-16T15:52:33.420126"
+    "surprise_idx": 0.407,
+    "generated_at": "2026-12-17T11:31:09.886268"
   },
   {
     "league": "Bundesliga",
@@ -2661,33 +2661,33 @@
       "pp_label": "\ud83d\udd00 1-2",
       "pp_pct": 66.6
     },
-    "ov_score": 50.9,
+    "ov_score": 58.5,
     "ov_details": {
-      "pinnacle_1": 2.23,
+      "pinnacle_1": 2.15,
       "pinnacle_X": 4.22,
-      "pinnacle_2": 2.89,
-      "novig_1": 43.5,
+      "pinnacle_2": 3.03,
+      "novig_1": 45.1,
       "novig_X": 23.0,
-      "novig_2": 33.6,
-      "vig_pct": 3.14,
+      "novig_2": 32.0,
+      "vig_pct": 3.21,
       "our_prob": 39.5,
-      "mkt_prob": 33.6,
-      "value_edge": 5.9,
+      "mkt_prob": 32.0,
+      "value_edge": 7.5,
       "market_favorite": "1",
-      "movement_pct": 1.37,
+      "movement_pct": -1.83,
       "is_sharp": false,
-      "snapshots": 4,
+      "snapshots": 5,
       "open_home": 2.19,
-      "ov_score": 50.9,
+      "ov_score": 58.5,
       "components": {
-        "value": 29.7,
+        "value": 37.6,
         "coherence": 15.0,
         "movement": 0.0,
-        "liquidity": 6.2
+        "liquidity": 6.0
       }
     },
-    "surprise_idx": 0.215,
-    "generated_at": "2026-12-16T15:52:33.981686"
+    "surprise_idx": 0.234,
+    "generated_at": "2026-12-17T11:31:10.440638"
   },
   {
     "league": "Bundesliga",
@@ -2750,9 +2750,9 @@
       "mkt_prob": 49.2,
       "value_edge": 8.3,
       "market_favorite": "1",
-      "movement_pct": -5.77,
+      "movement_pct": -5.29,
       "is_sharp": false,
-      "snapshots": 3,
+      "snapshots": 4,
       "open_home": 2.08,
       "ov_score": 91.8,
       "components": {
@@ -2763,7 +2763,7 @@
       }
     },
     "surprise_idx": 0.284,
-    "generated_at": "2026-12-16T15:52:34.306209"
+    "generated_at": "2026-12-17T11:31:10.987674"
   },
   {
     "league": "Bundesliga",
@@ -2778,13 +2778,13 @@
     "matchday": 14,
     "first_leg": null,
     "prediction": {
-      "home": 0.34316039170649326,
+      "home": 0.2931603917064932,
       "draw": 0.30102,
-      "away": 0.35581960829350673,
+      "away": 0.4058196082935068,
       "quantum_used": false,
       "goals_factor": 1.15,
-      "dc_1x": 0.6441803917064932,
-      "dc_x2": 0.6568396082935067,
+      "dc_1x": 0.5941803917064932,
+      "dc_x2": 0.7068396082935068,
       "dc_12": 0.6989799999999999,
       "over_25": 0.6665349073336966,
       "under_25": 0.3334650926663034,
@@ -2800,10 +2800,10 @@
       "combo_prob": 0.6729,
       "combo_score": 0.2025,
       "combo_certain": true,
-      "confidence": 0.3021,
-      "raw_confidence": 0.3021,
-      "best_out": "X",
-      "best_val": 0.30102
+      "confidence": 0.3444,
+      "raw_confidence": 0.3444,
+      "best_out": "2",
+      "best_val": 0.4058196082935068
     },
     "pp": {
       "pp_i_casa": 3.0,
@@ -2813,33 +2813,33 @@
       "pp_label": "\u2696\ufe0f FISSA X",
       "pp_pct": 49.9
     },
-    "ov_score": 62.6,
+    "ov_score": 37.5,
     "ov_details": {
       "pinnacle_1": 3.88,
-      "pinnacle_X": 4.55,
+      "pinnacle_X": 4.54,
       "pinnacle_2": 1.8,
       "novig_1": 24.9,
       "novig_X": 21.3,
       "novig_2": 53.8,
-      "vig_pct": 3.31,
-      "our_prob": 30.1,
-      "mkt_prob": 21.3,
-      "value_edge": 8.8,
+      "vig_pct": 3.36,
+      "our_prob": 40.6,
+      "mkt_prob": 53.8,
+      "value_edge": -13.2,
       "market_favorite": "2",
       "movement_pct": 3.19,
       "is_sharp": false,
-      "snapshots": 3,
+      "snapshots": 4,
       "open_home": 3.76,
-      "ov_score": 62.6,
+      "ov_score": 37.5,
       "components": {
-        "value": 40.0,
-        "coherence": 15.0,
+        "value": 0.0,
+        "coherence": 30.0,
         "movement": 2.0,
-        "liquidity": 5.6
+        "liquidity": 5.5
       }
     },
     "surprise_idx": 0.186,
-    "generated_at": "2026-12-16T15:52:35.114273"
+    "generated_at": "2026-12-17T11:31:11.532002"
   },
   {
     "league": "Bundesliga",
@@ -2876,8 +2876,8 @@
       "combo_prob": 0.7776,
       "combo_score": 0.2469,
       "combo_certain": true,
-      "confidence": 0.2399,
-      "raw_confidence": 0.2399,
+      "confidence": 0.268,
+      "raw_confidence": 0.268,
       "best_out": "1",
       "best_val": 0.4044634941068448
     },
@@ -2904,7 +2904,7 @@
       "market_favorite": "1",
       "movement_pct": 2.86,
       "is_sharp": false,
-      "snapshots": 3,
+      "snapshots": 4,
       "open_home": 2.1,
       "ov_score": 36.6,
       "components": {
@@ -2915,7 +2915,7 @@
       }
     },
     "surprise_idx": 0.232,
-    "generated_at": "2026-12-16T15:52:35.927598"
+    "generated_at": "2026-12-17T11:31:12.071290"
   },
   {
     "league": "Eredivisie",
@@ -2965,33 +2965,33 @@
       "pp_label": "\ud83d\udee1\ufe0f 1X",
       "pp_pct": 63.5
     },
-    "ov_score": 30.5,
+    "ov_score": 32.0,
     "ov_details": {
-      "pinnacle_1": 1.74,
-      "pinnacle_X": 4.1,
-      "pinnacle_2": 4.35,
-      "novig_1": 54.8,
-      "novig_X": 23.3,
-      "novig_2": 21.9,
-      "vig_pct": 4.85,
+      "pinnacle_1": 1.75,
+      "pinnacle_X": 4.04,
+      "pinnacle_2": 4.3,
+      "novig_1": 54.3,
+      "novig_X": 23.5,
+      "novig_2": 22.1,
+      "vig_pct": 5.15,
       "our_prob": 52.0,
-      "mkt_prob": 54.8,
-      "value_edge": -2.9,
+      "mkt_prob": 54.3,
+      "value_edge": -2.4,
       "market_favorite": "1",
-      "movement_pct": 1.18,
+      "movement_pct": 3.55,
       "is_sharp": false,
-      "snapshots": 3,
+      "snapshots": 4,
       "open_home": 1.69,
-      "ov_score": 30.5,
+      "ov_score": 32.0,
       "components": {
         "value": 0.0,
         "coherence": 30.0,
-        "movement": 0.0,
-        "liquidity": 0.5
+        "movement": 2.0,
+        "liquidity": 0.0
       }
     },
-    "surprise_idx": 0.352,
-    "generated_at": "2026-12-16T15:53:17.852502"
+    "surprise_idx": 0.346,
+    "generated_at": "2026-12-17T11:31:53.731658"
   },
   {
     "league": "Eredivisie",
@@ -3041,33 +3041,33 @@
       "pp_label": "\ud83d\udd00 1-2",
       "pp_pct": 31.6
     },
-    "ov_score": 59.7,
+    "ov_score": 46.7,
     "ov_details": {
-      "pinnacle_1": 3.88,
-      "pinnacle_X": 4.03,
-      "pinnacle_2": 1.84,
-      "novig_1": 24.6,
-      "novig_X": 23.6,
-      "novig_2": 51.8,
-      "vig_pct": 4.93,
+      "pinnacle_1": 4.19,
+      "pinnacle_X": 4.13,
+      "pinnacle_2": 1.75,
+      "novig_1": 22.7,
+      "novig_X": 23.0,
+      "novig_2": 54.3,
+      "vig_pct": 5.22,
       "our_prob": 29.4,
-      "mkt_prob": 23.6,
-      "value_edge": 5.7,
+      "mkt_prob": 23.0,
+      "value_edge": 6.3,
       "market_favorite": "2",
-      "movement_pct": -5.38,
+      "movement_pct": 2.44,
       "is_sharp": false,
-      "snapshots": 3,
+      "snapshots": 4,
       "open_home": 4.09,
-      "ov_score": 59.7,
+      "ov_score": 46.7,
       "components": {
-        "value": 28.5,
+        "value": 31.7,
         "coherence": 15.0,
-        "movement": 16.0,
-        "liquidity": 0.2
+        "movement": 0.0,
+        "liquidity": 0.0
       }
     },
-    "surprise_idx": 0.189,
-    "generated_at": "2026-12-16T15:53:18.253807"
+    "surprise_idx": 0.212,
+    "generated_at": "2026-12-17T11:31:54.282290"
   },
   {
     "league": "Eredivisie",
@@ -3132,7 +3132,7 @@
       "market_favorite": "2",
       "movement_pct": 6.07,
       "is_sharp": false,
-      "snapshots": 4,
+      "snapshots": 5,
       "open_home": 2.47,
       "ov_score": 58.0,
       "components": {
@@ -3143,7 +3143,7 @@
       }
     },
     "surprise_idx": 0.129,
-    "generated_at": "2026-12-16T15:53:19.016041"
+    "generated_at": "2026-12-17T11:31:54.856636"
   },
   {
     "league": "Eredivisie",
@@ -3180,8 +3180,8 @@
       "combo_prob": 0.7706,
       "combo_score": 0.3909,
       "combo_certain": true,
-      "confidence": 0.3413,
-      "raw_confidence": 0.3413,
+      "confidence": 0.3662,
+      "raw_confidence": 0.3662,
       "best_out": "2",
       "best_val": 0.5072342143827996
     },
@@ -3193,7 +3193,7 @@
       "pp_label": "\ud83d\udd00 1-2",
       "pp_pct": 30.9
     },
-    "ov_score": 66.5,
+    "ov_score": 76.5,
     "ov_details": {
       "pinnacle_1": 3.01,
       "pinnacle_X": 3.86,
@@ -3206,20 +3206,20 @@
       "mkt_prob": 43.6,
       "value_edge": 7.2,
       "market_favorite": "2",
-      "movement_pct": 1.94,
+      "movement_pct": -2.59,
       "is_sharp": false,
-      "snapshots": 4,
+      "snapshots": 5,
       "open_home": 3.09,
-      "ov_score": 66.5,
+      "ov_score": 76.5,
       "components": {
         "value": 35.8,
         "coherence": 30.0,
-        "movement": 0.0,
+        "movement": 10.0,
         "liquidity": 0.7
       }
     },
     "surprise_idx": 0.103,
-    "generated_at": "2026-12-16T15:53:19.807944"
+    "generated_at": "2026-12-17T11:31:55.394897"
   },
   {
     "league": "Eredivisie",
@@ -3269,33 +3269,33 @@
       "pp_label": "\u2696\ufe0f FISSA X",
       "pp_pct": 53.6
     },
-    "ov_score": 40.0,
+    "ov_score": 30.0,
     "ov_details": {
-      "pinnacle_1": 1.47,
-      "pinnacle_X": 4.95,
-      "pinnacle_2": 5.82,
-      "novig_1": 64.5,
-      "novig_X": 19.2,
-      "novig_2": 16.3,
-      "vig_pct": 5.41,
+      "pinnacle_1": 1.45,
+      "pinnacle_X": 5.02,
+      "pinnacle_2": 6.02,
+      "novig_1": 65.4,
+      "novig_X": 18.9,
+      "novig_2": 15.8,
+      "vig_pct": 5.5,
       "our_prob": 58.6,
-      "mkt_prob": 64.5,
-      "value_edge": -6.0,
+      "mkt_prob": 65.4,
+      "value_edge": -6.8,
       "market_favorite": "1",
-      "movement_pct": -2.04,
+      "movement_pct": -1.36,
       "is_sharp": false,
-      "snapshots": 3,
+      "snapshots": 4,
       "open_home": 1.47,
-      "ov_score": 40.0,
+      "ov_score": 30.0,
       "components": {
         "value": 0.0,
         "coherence": 30.0,
-        "movement": 10.0,
+        "movement": 0.0,
         "liquidity": 0.0
       }
     },
-    "surprise_idx": 0.469,
-    "generated_at": "2026-12-16T15:53:20.390238"
+    "surprise_idx": 0.48,
+    "generated_at": "2026-12-17T11:31:55.968307"
   },
   {
     "league": "Eredivisie",
@@ -3310,13 +3310,13 @@
     "matchday": 17,
     "first_leg": null,
     "prediction": {
-      "home": 0.3681230699055542,
+      "home": 0.41812306990555426,
       "draw": 0.29682000000000003,
-      "away": 0.33505693009444576,
+      "away": 0.2850569300944457,
       "quantum_used": false,
       "goals_factor": 1.1,
-      "dc_1x": 0.6649430699055543,
-      "dc_x2": 0.6318769300944458,
+      "dc_1x": 0.7149430699055543,
+      "dc_x2": 0.5818769300944457,
       "dc_12": 0.7031799999999999,
       "over_25": 0.85,
       "under_25": 0.15000000000000002,
@@ -3332,10 +3332,10 @@
       "combo_prob": 0.82,
       "combo_score": 0.2434,
       "combo_certain": true,
-      "confidence": 0.2693,
-      "raw_confidence": 0.2693,
-      "best_out": "X",
-      "best_val": 0.29682000000000003
+      "confidence": 0.3067,
+      "raw_confidence": 0.3067,
+      "best_out": "1",
+      "best_val": 0.41812306990555426
     },
     "pp": {
       "pp_i_casa": 7.35,
@@ -3348,7 +3348,7 @@
     "ov_score": null,
     "ov_details": {},
     "surprise_idx": 0.358,
-    "generated_at": "2026-12-16T15:53:20.782691"
+    "generated_at": "2026-12-17T11:31:56.183368"
   },
   {
     "league": "Eredivisie",
@@ -3398,33 +3398,33 @@
       "pp_label": "\ud83d\udee1\ufe0f X2",
       "pp_pct": 36.7
     },
-    "ov_score": 55.8,
+    "ov_score": 66.0,
     "ov_details": {
-      "pinnacle_1": 2.18,
-      "pinnacle_X": 3.95,
-      "pinnacle_2": 2.98,
-      "novig_1": 43.8,
-      "novig_X": 24.2,
-      "novig_2": 32.0,
-      "vig_pct": 4.75,
+      "pinnacle_1": 2.15,
+      "pinnacle_X": 3.99,
+      "pinnacle_2": 3.02,
+      "novig_1": 44.4,
+      "novig_X": 23.9,
+      "novig_2": 31.6,
+      "vig_pct": 4.69,
       "our_prob": 44.2,
-      "mkt_prob": 32.0,
-      "value_edge": 12.1,
+      "mkt_prob": 31.6,
+      "value_edge": 12.5,
       "market_favorite": "1",
-      "movement_pct": -0.9,
+      "movement_pct": -3.15,
       "is_sharp": false,
-      "snapshots": 2,
+      "snapshots": 3,
       "open_home": 2.22,
-      "ov_score": 55.8,
+      "ov_score": 66.0,
       "components": {
         "value": 40.0,
         "coherence": 15.0,
-        "movement": 0.0,
-        "liquidity": 0.8
+        "movement": 10.0,
+        "liquidity": 1.0
       }
     },
-    "surprise_idx": 0.218,
-    "generated_at": "2026-12-16T15:53:21.370697"
+    "surprise_idx": 0.226,
+    "generated_at": "2026-12-17T11:31:56.717159"
   },
   {
     "league": "Eredivisie",
@@ -3439,13 +3439,13 @@
     "matchday": 17,
     "first_leg": null,
     "prediction": {
-      "home": 0.2396268237397846,
+      "home": 0.18962682373978462,
       "draw": 0.26326000000000005,
-      "away": 0.49711317626021534,
+      "away": 0.5471131762602153,
       "quantum_used": false,
       "goals_factor": 1.1,
-      "dc_1x": 0.5028868237397847,
-      "dc_x2": 0.7603731762602154,
+      "dc_1x": 0.45288682373978467,
+      "dc_x2": 0.8103731762602153,
       "dc_12": 0.73674,
       "over_25": 0.8148577142617279,
       "under_25": 0.18514228573827207,
@@ -3459,12 +3459,12 @@
       "combo_label": "2+BTTS",
       "combo_leg": "BTTS",
       "combo_prob": 0.7797,
-      "combo_score": 0.3876,
+      "combo_score": 0.4266,
       "combo_certain": true,
-      "confidence": 0.2581,
-      "raw_confidence": 0.2581,
+      "confidence": 0.2955,
+      "raw_confidence": 0.2955,
       "best_out": "2",
-      "best_val": 0.49711317626021534
+      "best_val": 0.5471131762602153
     },
     "pp": {
       "pp_i_casa": 6.45,
@@ -3483,13 +3483,13 @@
       "novig_X": 20.8,
       "novig_2": 59.0,
       "vig_pct": 5.23,
-      "our_prob": 49.7,
+      "our_prob": 54.7,
       "mkt_prob": 59.0,
-      "value_edge": -9.3,
+      "value_edge": -4.3,
       "market_favorite": "2",
       "movement_pct": 0.0,
       "is_sharp": false,
-      "snapshots": 2,
+      "snapshots": 3,
       "open_home": 4.72,
       "ov_score": 30.0,
       "components": {
@@ -3500,7 +3500,7 @@
       }
     },
     "surprise_idx": 0.244,
-    "generated_at": "2026-12-16T15:53:22.157315"
+    "generated_at": "2026-12-17T11:31:57.278321"
   },
   {
     "league": "Eredivisie",
@@ -3537,8 +3537,8 @@
       "combo_prob": 0.8968,
       "combo_score": 0.6383,
       "combo_certain": true,
-      "confidence": 0.4013,
-      "raw_confidence": 0.4013,
+      "confidence": 0.4262,
+      "raw_confidence": 0.4262,
       "best_out": "1",
       "best_val": 0.7117934505927175
     },
@@ -3550,33 +3550,33 @@
       "pp_label": "\ud83c\udfaf FISSA 1",
       "pp_pct": 79.6
     },
-    "ov_score": 30.4,
+    "ov_score": 30.0,
     "ov_details": {
       "pinnacle_1": 1.12,
-      "pinnacle_X": 10.64,
-      "pinnacle_2": 16.17,
-      "novig_1": 85.1,
-      "novig_X": 9.0,
-      "novig_2": 5.9,
-      "vig_pct": 4.87,
+      "pinnacle_X": 10.45,
+      "pinnacle_2": 15.75,
+      "novig_1": 84.9,
+      "novig_X": 9.1,
+      "novig_2": 6.0,
+      "vig_pct": 5.2,
       "our_prob": 71.2,
-      "mkt_prob": 85.1,
-      "value_edge": -14.0,
+      "mkt_prob": 84.9,
+      "value_edge": -13.7,
       "market_favorite": "1",
       "movement_pct": 0.0,
       "is_sharp": false,
-      "snapshots": 2,
+      "snapshots": 3,
       "open_home": 1.12,
-      "ov_score": 30.4,
+      "ov_score": 30.0,
       "components": {
         "value": 0.0,
         "coherence": 30.0,
         "movement": 0.0,
-        "liquidity": 0.4
+        "liquidity": 0.0
       }
     },
     "surprise_idx": 0.488,
-    "generated_at": "2026-12-16T15:53:22.944545"
+    "generated_at": "2026-12-17T11:31:57.821629"
   },
   {
     "league": "Primeira Liga",
@@ -3591,13 +3591,13 @@
     "matchday": 15,
     "first_leg": null,
     "prediction": {
-      "home": 0.4155854513914101,
+      "home": 0.46558545139141017,
       "draw": 0.3498200000000001,
-      "away": 0.2345945486085898,
+      "away": 0.18459454860858976,
       "quantum_used": false,
       "goals_factor": 0.95,
-      "dc_1x": 0.7654054513914101,
-      "dc_x2": 0.5844145486085899,
+      "dc_1x": 0.8154054513914102,
+      "dc_x2": 0.5344145486085898,
       "dc_12": 0.65018,
       "over_25": 0.3885254588462621,
       "under_25": 0.6114745411537379,
@@ -3613,10 +3613,10 @@
       "combo_prob": 0.811,
       "combo_score": 0.2837,
       "combo_certain": true,
-      "confidence": 0.2202,
-      "raw_confidence": 0.2202,
+      "confidence": 0.25,
+      "raw_confidence": 0.25,
       "best_out": "1",
-      "best_val": 0.4155854513914101
+      "best_val": 0.46558545139141017
     },
     "pp": {
       "pp_i_casa": 5.4,
@@ -3626,33 +3626,33 @@
       "pp_label": "\u2696\ufe0f FISSA X",
       "pp_pct": 44.3
     },
-    "ov_score": 56.6,
+    "ov_score": 80.8,
     "ov_details": {
-      "pinnacle_1": 2.62,
-      "pinnacle_X": 3.16,
-      "pinnacle_2": 2.87,
-      "novig_1": 36.5,
-      "novig_X": 30.2,
-      "novig_2": 33.3,
-      "vig_pct": 4.66,
-      "our_prob": 41.6,
-      "mkt_prob": 36.5,
-      "value_edge": 5.1,
+      "pinnacle_1": 2.68,
+      "pinnacle_X": 3.15,
+      "pinnacle_2": 2.8,
+      "novig_1": 35.6,
+      "novig_X": 30.3,
+      "novig_2": 34.1,
+      "vig_pct": 4.77,
+      "our_prob": 46.6,
+      "mkt_prob": 35.6,
+      "value_edge": 10.9,
       "market_favorite": "1",
-      "movement_pct": -1.8,
+      "movement_pct": -3.6,
       "is_sharp": false,
-      "snapshots": 3,
+      "snapshots": 4,
       "open_home": 2.78,
-      "ov_score": 56.6,
+      "ov_score": 80.8,
       "components": {
-        "value": 25.4,
+        "value": 40.0,
         "coherence": 30.0,
-        "movement": 0.0,
-        "liquidity": 1.1
+        "movement": 10.0,
+        "liquidity": 0.8
       }
     },
-    "surprise_idx": 0.142,
-    "generated_at": "2026-12-16T15:53:45.492401"
+    "surprise_idx": 0.141,
+    "generated_at": "2026-12-17T11:32:19.988934"
   },
   {
     "league": "Primeira Liga",
@@ -3717,7 +3717,7 @@
       "market_favorite": "1",
       "movement_pct": 1.67,
       "is_sharp": false,
-      "snapshots": 3,
+      "snapshots": 4,
       "open_home": 1.8,
       "ov_score": 70.0,
       "components": {
@@ -3728,7 +3728,7 @@
       }
     },
     "surprise_idx": 0.318,
-    "generated_at": "2026-12-16T15:53:46.020499"
+    "generated_at": "2026-12-17T11:32:20.534232"
   },
   {
     "league": "Primeira Liga",
@@ -3793,7 +3793,7 @@
       "market_favorite": "1",
       "movement_pct": 2.45,
       "is_sharp": false,
-      "snapshots": 3,
+      "snapshots": 4,
       "open_home": 2.45,
       "ov_score": 71.0,
       "components": {
@@ -3804,7 +3804,7 @@
       }
     },
     "surprise_idx": 0.137,
-    "generated_at": "2026-12-16T15:53:46.814114"
+    "generated_at": "2026-12-17T11:32:21.112610"
   },
   {
     "league": "Primeira Liga",
@@ -3819,13 +3819,13 @@
     "matchday": 15,
     "first_leg": null,
     "prediction": {
-      "home": 0.47570175861766717,
+      "home": 0.5257017586176672,
       "draw": 0.34440000000000004,
-      "away": 0.1798982413823328,
+      "away": 0.12989824138233275,
       "quantum_used": false,
       "goals_factor": 0.95,
-      "dc_1x": 0.8201017586176672,
-      "dc_x2": 0.5242982413823328,
+      "dc_1x": 0.8701017586176673,
+      "dc_x2": 0.4742982413823328,
       "dc_12": 0.6556,
       "over_25": 0.6134305712833956,
       "under_25": 0.3865694287166044,
@@ -3836,15 +3836,15 @@
       "btts_n": 0.3777960821341736,
       "xg_home": 1.8,
       "xg_away": 1.37,
-      "combo_label": "X+O1.5",
+      "combo_label": "1+O1.5",
       "combo_leg": "O1.5",
       "combo_prob": 0.8246,
-      "combo_score": 0.284,
+      "combo_score": 0.4335,
       "combo_certain": true,
-      "confidence": 0.2349,
-      "raw_confidence": 0.2349,
+      "confidence": 0.2647,
+      "raw_confidence": 0.2647,
       "best_out": "1",
-      "best_val": 0.47570175861766717
+      "best_val": 0.5257017586176672
     },
     "pp": {
       "pp_i_casa": 3.9,
@@ -3857,7 +3857,7 @@
     "ov_score": null,
     "ov_details": {},
     "surprise_idx": 0.358,
-    "generated_at": "2026-12-16T15:53:47.216386"
+    "generated_at": "2026-12-17T11:32:21.282867"
   },
   {
     "league": "Primeira Liga",
@@ -3872,14 +3872,14 @@
     "matchday": 15,
     "first_leg": null,
     "prediction": {
-      "home": 0.6335825104649483,
-      "draw": 0.3180238224719407,
-      "away": 0.04839366706311108,
+      "home": 0.6046130402131766,
+      "draw": 0.32858,
+      "away": 0.06680695978682338,
       "quantum_used": false,
       "goals_factor": 0.95,
-      "dc_1x": 0.951606332936889,
-      "dc_x2": 0.3664174895350518,
-      "dc_12": 0.6819761775280594,
+      "dc_1x": 0.9331930402131766,
+      "dc_x2": 0.39538695978682337,
+      "dc_12": 0.67142,
       "over_25": 0.3656004473681437,
       "under_25": 0.6343995526318563,
       "over_15": 0.6347,
@@ -3892,12 +3892,12 @@
       "combo_label": "1+U3.5",
       "combo_leg": "U3.5",
       "combo_prob": 0.8278,
-      "combo_score": 0.5245,
+      "combo_score": 0.5005,
       "combo_certain": true,
-      "confidence": 0.2318,
-      "raw_confidence": 0.2318,
+      "confidence": 0.242,
+      "raw_confidence": 0.242,
       "best_out": "1",
-      "best_val": 0.6335825104649483
+      "best_val": 0.6046130402131766
     },
     "pp": {
       "pp_i_casa": 4.5,
@@ -3916,13 +3916,13 @@
       "novig_X": 28.8,
       "novig_2": 31.4,
       "vig_pct": 4.68,
-      "our_prob": 63.4,
+      "our_prob": 60.5,
       "mkt_prob": 39.8,
-      "value_edge": 23.6,
+      "value_edge": 20.7,
       "market_favorite": "1",
       "movement_pct": -8.75,
       "is_sharp": false,
-      "snapshots": 2,
+      "snapshots": 3,
       "open_home": 2.63,
       "ov_score": 87.1,
       "components": {
@@ -3933,7 +3933,7 @@
       }
     },
     "surprise_idx": 0.17,
-    "generated_at": "2026-12-16T15:53:48.018281"
+    "generated_at": "2026-12-17T11:32:21.845035"
   },
   {
     "league": "Primeira Liga",
@@ -3983,33 +3983,33 @@
       "pp_label": "\ud83c\udfaf FISSA 2",
       "pp_pct": 20.7
     },
-    "ov_score": 40.6,
+    "ov_score": 30.7,
     "ov_details": {
-      "pinnacle_1": 16.25,
-      "pinnacle_X": 9.82,
+      "pinnacle_1": 16.28,
+      "pinnacle_X": 9.86,
       "pinnacle_2": 1.13,
       "novig_1": 5.9,
       "novig_X": 9.7,
-      "novig_2": 84.4,
-      "vig_pct": 4.83,
+      "novig_2": 84.5,
+      "vig_pct": 4.78,
       "our_prob": 65.7,
-      "mkt_prob": 84.4,
-      "value_edge": -18.7,
+      "mkt_prob": 84.5,
+      "value_edge": -18.8,
       "market_favorite": "2",
-      "movement_pct": -4.28,
+      "movement_pct": 0.93,
       "is_sharp": false,
-      "snapshots": 2,
+      "snapshots": 3,
       "open_home": 16.13,
-      "ov_score": 40.6,
+      "ov_score": 30.7,
       "components": {
         "value": 0.0,
         "coherence": 30.0,
-        "movement": 10.0,
-        "liquidity": 0.6
+        "movement": 0.0,
+        "liquidity": 0.7
       }
     },
     "surprise_idx": 0.416,
-    "generated_at": "2026-12-16T15:53:48.797418"
+    "generated_at": "2026-12-17T11:32:22.400570"
   },
   {
     "league": "Primeira Liga",
@@ -4024,14 +4024,14 @@
     "matchday": 15,
     "first_leg": null,
     "prediction": {
-      "home": 0.19415562017981897,
+      "home": 0.14415562017981903,
       "draw": 0.30808,
-      "away": 0.49776437982018107,
+      "away": 0.5477643798201809,
       "quantum_used": false,
       "goals_factor": 0.95,
-      "dc_1x": 0.502235620179819,
-      "dc_x2": 0.8058443798201811,
-      "dc_12": 0.6919200000000001,
+      "dc_1x": 0.45223562017981905,
+      "dc_x2": 0.8558443798201809,
+      "dc_12": 0.6919199999999999,
       "over_25": 0.4847039369787983,
       "under_25": 0.5152960630212017,
       "over_15": 0.735,
@@ -4041,15 +4041,15 @@
       "btts_n": 0.5152303979631365,
       "xg_home": 0.89,
       "xg_away": 1.72,
-      "combo_label": "X+O1.5",
+      "combo_label": "2+O1.5",
       "combo_leg": "O1.5",
       "combo_prob": 0.735,
-      "combo_score": 0.2264,
+      "combo_score": 0.4026,
       "combo_certain": true,
-      "confidence": 0.2378,
-      "raw_confidence": 0.2378,
+      "confidence": 0.2675,
+      "raw_confidence": 0.2675,
       "best_out": "2",
-      "best_val": 0.49776437982018107
+      "best_val": 0.5477643798201809
     },
     "pp": {
       "pp_i_casa": 5.7,
@@ -4068,13 +4068,13 @@
       "novig_X": 21.0,
       "novig_2": 65.5,
       "vig_pct": 5.25,
-      "our_prob": 49.8,
+      "our_prob": 54.8,
       "mkt_prob": 65.5,
-      "value_edge": -15.8,
+      "value_edge": -10.8,
       "market_favorite": "2",
-      "movement_pct": -1.56,
+      "movement_pct": 0.14,
       "is_sharp": false,
-      "snapshots": 2,
+      "snapshots": 3,
       "open_home": 7.03,
       "ov_score": 30.0,
       "components": {
@@ -4085,7 +4085,7 @@
       }
     },
     "surprise_idx": 0.324,
-    "generated_at": "2026-12-16T15:53:49.629699"
+    "generated_at": "2026-12-17T11:32:22.943711"
   },
   {
     "league": "Primeira Liga",
@@ -4148,6 +4148,10 @@
       "mkt_prob": 69.8,
       "value_edge": -22.1,
       "market_favorite": "1",
+      "movement_pct": 2.26,
+      "is_sharp": false,
+      "snapshots": 2,
+      "open_home": 1.33,
       "ov_score": 30.0,
       "components": {
         "value": 0.0,
@@ -4157,7 +4161,7 @@
       }
     },
     "surprise_idx": 0.266,
-    "generated_at": "2026-12-16T15:53:50.190354"
+    "generated_at": "2026-12-17T11:32:23.486157"
   },
   {
     "league": "Primeira Liga",
@@ -4194,8 +4198,8 @@
       "combo_prob": 0.8088,
       "combo_score": 0.5742,
       "combo_certain": true,
-      "confidence": 0.3099,
-      "raw_confidence": 0.3099,
+      "confidence": 0.3298,
+      "raw_confidence": 0.3298,
       "best_out": "1",
       "best_val": 0.7098826842017132
     },
@@ -4220,6 +4224,10 @@
       "mkt_prob": 80.3,
       "value_edge": -9.3,
       "market_favorite": "1",
+      "movement_pct": 0.0,
+      "is_sharp": false,
+      "snapshots": 2,
+      "open_home": 1.18,
       "ov_score": 30.0,
       "components": {
         "value": 0.0,
@@ -4229,7 +4237,7 @@
       }
     },
     "surprise_idx": 0.488,
-    "generated_at": "2026-12-16T15:53:50.530999"
+    "generated_at": "2026-12-17T11:32:24.015139"
   },
   {
     "league": "Championship",
@@ -4282,7 +4290,7 @@
     "ov_score": null,
     "ov_details": {},
     "surprise_idx": 0.358,
-    "generated_at": "2026-12-16T15:54:12.264826"
+    "generated_at": "2026-12-17T11:32:46.129274"
   },
   {
     "league": "Championship",
@@ -4335,7 +4343,7 @@
     "ov_score": null,
     "ov_details": {},
     "surprise_idx": 0.358,
-    "generated_at": "2026-12-16T15:54:12.667729"
+    "generated_at": "2026-12-17T11:32:46.306201"
   },
   {
     "league": "Championship",
@@ -4388,7 +4396,7 @@
     "ov_score": null,
     "ov_details": {},
     "surprise_idx": 0.358,
-    "generated_at": "2026-12-16T15:54:12.830351"
+    "generated_at": "2026-12-17T11:32:46.495452"
   },
   {
     "league": "Championship",
@@ -4441,7 +4449,7 @@
     "ov_score": null,
     "ov_details": {},
     "surprise_idx": 0.358,
-    "generated_at": "2026-12-16T15:54:13.249360"
+    "generated_at": "2026-12-17T11:32:46.690130"
   },
   {
     "league": "Championship",
@@ -4494,7 +4502,7 @@
     "ov_score": null,
     "ov_details": {},
     "surprise_idx": 0.358,
-    "generated_at": "2026-12-16T15:54:13.622037"
+    "generated_at": "2026-12-17T11:32:46.877000"
   },
   {
     "league": "Championship",
@@ -4547,7 +4555,7 @@
     "ov_score": null,
     "ov_details": {},
     "surprise_idx": 0.358,
-    "generated_at": "2026-12-16T15:54:13.800777"
+    "generated_at": "2026-12-17T11:32:47.048749"
   },
   {
     "league": "Championship",
@@ -4600,7 +4608,7 @@
     "ov_score": null,
     "ov_details": {},
     "surprise_idx": 0.358,
-    "generated_at": "2026-12-16T15:54:14.206091"
+    "generated_at": "2026-12-17T11:32:47.225845"
   },
   {
     "league": "Championship",
@@ -4653,7 +4661,7 @@
     "ov_score": null,
     "ov_details": {},
     "surprise_idx": 0.358,
-    "generated_at": "2026-12-16T15:54:14.571299"
+    "generated_at": "2026-12-17T11:32:47.409645"
   },
   {
     "league": "Championship",
@@ -4706,7 +4714,7 @@
     "ov_score": null,
     "ov_details": {},
     "surprise_idx": 0.358,
-    "generated_at": "2026-12-16T15:54:14.930442"
+    "generated_at": "2026-12-17T11:32:47.598917"
   },
   {
     "league": "Championship",
@@ -4759,6 +4767,6 @@
     "ov_score": null,
     "ov_details": {},
     "surprise_idx": 0.358,
-    "generated_at": "2026-12-16T15:54:15.338509"
+    "generated_at": "2026-12-17T11:32:47.780337"
   }
 ]

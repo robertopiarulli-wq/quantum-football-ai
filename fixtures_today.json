@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T15:55:26.133650",
-  "date": "16/12/2026",
+  "generated_at": "2026-12-17T11:33:59.297856",
+  "date": "17/12/2026",
   "total": 67,
   "fixtures": [
     {
@@ -38,25 +38,25 @@
         "pp_pct": 48.9
       },
       "ov": {
-        "score": 78.4,
+        "score": 78.1,
         "pin1": 3.02,
-        "pinX": 3.98,
-        "pin2": 2.23,
+        "pinX": 4.03,
+        "pin2": 2.21,
         "novig_1": 32.1,
-        "novig_X": 24.4,
-        "novig_2": 43.5,
-        "mkt_prob": 43.5,
-        "vig_pct": 3.08,
-        "edge": 8.5,
+        "novig_X": 24.1,
+        "novig_2": 43.9,
+        "mkt_prob": 43.9,
+        "vig_pct": 3.18,
+        "edge": 8.2,
         "misalign": null,
         "market_fav": "2",
         "components": {
           "value": 40.0,
           "coherence": 30.0,
           "movement": 2.0,
-          "liquidity": 6.4
+          "liquidity": 6.1
         },
-        "movement_pct": 6.91,
+        "movement_pct": 9.82,
         "surprise_idx": 0.098
       }
     },
@@ -95,25 +95,25 @@
         "pp_pct": 16.8
       },
       "ov": {
-        "score": 36.8,
-        "pin1": 9.49,
-        "pinX": 6.45,
+        "score": 36.4,
+        "pin1": 9.44,
+        "pinX": 6.42,
         "pin2": 1.29,
         "novig_1": 10.2,
         "novig_X": 15.0,
-        "novig_2": 74.9,
-        "mkt_prob": 74.9,
-        "vig_pct": 3.56,
-        "edge": -5.6,
+        "novig_2": 74.8,
+        "mkt_prob": 74.8,
+        "vig_pct": 3.69,
+        "edge": -5.5,
         "misalign": null,
         "market_fav": "2",
         "components": {
           "value": 0.0,
           "coherence": 30.0,
           "movement": 2.0,
-          "liquidity": 4.8
+          "liquidity": 4.4
         },
-        "movement_pct": 8.94,
+        "movement_pct": 8.26,
         "surprise_idx": 0.364
       }
     },
@@ -125,11 +125,11 @@
       "date": "19/12/2026",
       "time": "15:00",
       "pred": {
-        "home": 0.5465,
+        "home": 0.4965,
         "draw": 0.2485,
-        "away": 0.205,
-        "dc1x": 0.795,
-        "dcx2": 0.4535,
+        "away": 0.255,
+        "dc1x": 0.745,
+        "dcx2": 0.5035,
         "dc12": 0.7515,
         "over25": 0.5741,
         "under25": 0.4259,
@@ -137,9 +137,9 @@
         "bttsN": 0.3997,
         "xg_h": "1.56",
         "xg_a": "1.42",
-        "conf": 0.4077,
+        "conf": 0.4154,
         "best": "1",
-        "bestP": 0.5465,
+        "bestP": 0.4965,
         "combo": "1+O1.5",
         "comboP": 0.799
       },
@@ -152,26 +152,26 @@
         "pp_pct": 44.2
       },
       "ov": {
-        "score": 52.2,
-        "pin1": 1.87,
-        "pinX": 3.79,
-        "pin2": 4.28,
-        "novig_1": 51.8,
-        "novig_X": 25.6,
-        "novig_2": 22.6,
-        "mkt_prob": 51.8,
-        "vig_pct": 3.23,
-        "edge": 2.9,
+        "score": 37.2,
+        "pin1": 1.85,
+        "pinX": 3.81,
+        "pin2": 4.32,
+        "novig_1": 52.2,
+        "novig_X": 25.4,
+        "novig_2": 22.4,
+        "mkt_prob": 52.2,
+        "vig_pct": 3.45,
+        "edge": -2.6,
         "misalign": null,
         "market_fav": "1",
         "components": {
-          "value": 14.3,
+          "value": 0.0,
           "coherence": 30.0,
           "movement": 2.0,
-          "liquidity": 5.9
+          "liquidity": 5.2
         },
-        "movement_pct": 5.03,
-        "surprise_idx": 0.315
+        "movement_pct": 3.35,
+        "surprise_idx": 0.32
       }
     },
     {
@@ -182,11 +182,11 @@
       "date": "19/12/2026",
       "time": "18:00",
       "pred": {
-        "home": 0.5458,
+        "home": 0.5958,
         "draw": 0.2494,
-        "away": 0.2048,
-        "dc1x": 0.7952,
-        "dcx2": 0.4542,
+        "away": 0.1548,
+        "dc1x": 0.8452,
+        "dcx2": 0.4042,
         "dc12": 0.7506,
         "over25": 0.6312,
         "under25": 0.3688,
@@ -194,9 +194,9 @@
         "bttsN": 0.3742,
         "xg_h": "1.94",
         "xg_a": "1.31",
-        "conf": 0.4165,
+        "conf": 0.4626,
         "best": "1",
-        "bestP": 0.5458,
+        "bestP": 0.5958,
         "combo": "1+O1.5",
         "comboP": 0.8357
       },
@@ -209,26 +209,26 @@
         "pp_pct": 69.1
       },
       "ov": {
-        "score": 76.6,
-        "pin1": 2.64,
+        "score": 76.5,
+        "pin1": 2.62,
         "pinX": 3.61,
-        "pin2": 2.67,
-        "novig_1": 36.8,
+        "pin2": 2.69,
+        "novig_1": 37.0,
         "novig_X": 26.9,
-        "novig_2": 36.4,
-        "mkt_prob": 36.8,
-        "vig_pct": 3.03,
-        "edge": 17.8,
+        "novig_2": 36.1,
+        "mkt_prob": 37.0,
+        "vig_pct": 3.04,
+        "edge": 22.5,
         "misalign": null,
         "market_fav": "1",
         "components": {
           "value": 40.0,
           "coherence": 30.0,
           "movement": 0.0,
-          "liquidity": 6.6
+          "liquidity": 6.5
         },
-        "movement_pct": 2.33,
-        "surprise_idx": 0.134
+        "movement_pct": 1.55,
+        "surprise_idx": 0.136
       }
     },
     {
@@ -266,26 +266,26 @@
         "pp_pct": 78.1
       },
       "ov": {
-        "score": 86.1,
-        "pin1": 1.92,
+        "score": 85.7,
+        "pin1": 1.93,
         "pinX": 3.62,
-        "pin2": 4.26,
-        "novig_1": 50.5,
-        "novig_X": 26.8,
-        "novig_2": 22.8,
-        "mkt_prob": 50.5,
-        "vig_pct": 3.18,
-        "edge": 23.2,
+        "pin2": 4.19,
+        "novig_1": 50.2,
+        "novig_X": 26.7,
+        "novig_2": 23.1,
+        "mkt_prob": 50.2,
+        "vig_pct": 3.3,
+        "edge": 23.6,
         "misalign": null,
         "market_fav": "1",
         "components": {
           "value": 40.0,
           "coherence": 30.0,
           "movement": 10.0,
-          "liquidity": 6.1
+          "liquidity": 5.7
         },
-        "movement_pct": -4.02,
-        "surprise_idx": 0.3
+        "movement_pct": -3.02,
+        "surprise_idx": 0.296
       }
     },
     {
@@ -296,11 +296,11 @@
       "date": "20/12/2026",
       "time": "12:30",
       "pred": {
-        "home": 0.3653,
+        "home": 0.4153,
         "draw": 0.2334,
-        "away": 0.4013,
-        "dc1x": 0.5987,
-        "dcx2": 0.6347,
+        "away": 0.3513,
+        "dc1x": 0.6487,
+        "dcx2": 0.5847,
         "dc12": 0.7666,
         "over25": 0.5209,
         "under25": 0.4791,
@@ -308,10 +308,10 @@
         "bttsN": 0.4528,
         "xg_h": "1.15",
         "xg_a": "1.61",
-        "conf": 0.233,
-        "best": "2",
-        "bestP": 0.4013,
-        "combo": "2+O1.5",
+        "conf": 0.3959,
+        "best": "1",
+        "bestP": 0.4153,
+        "combo": "1+O1.5",
         "comboP": 0.762
       },
       "pp": {
@@ -323,25 +323,25 @@
         "pp_pct": 36.2
       },
       "ov": {
-        "score": 61.6,
+        "score": 36.3,
         "pin1": 2.29,
-        "pinX": 3.39,
-        "pin2": 3.35,
+        "pinX": 3.4,
+        "pin2": 3.33,
         "novig_1": 42.4,
-        "novig_X": 28.6,
-        "novig_2": 29.0,
-        "mkt_prob": 29.0,
-        "vig_pct": 3.02,
-        "edge": 11.2,
+        "novig_X": 28.5,
+        "novig_2": 29.1,
+        "mkt_prob": 42.4,
+        "vig_pct": 3.11,
+        "edge": -0.8,
         "misalign": null,
         "market_fav": "1",
         "components": {
-          "value": 40.0,
-          "coherence": 15.0,
+          "value": 0.0,
+          "coherence": 30.0,
           "movement": 0.0,
-          "liquidity": 6.6
+          "liquidity": 6.3
         },
-        "movement_pct": 0.0,
+        "movement_pct": 0.88,
         "surprise_idx": 0.201
       }
     },
@@ -380,25 +380,25 @@
         "pp_pct": 69.4
       },
       "ov": {
-        "score": 76.2,
+        "score": 76.3,
         "pin1": 2.08,
-        "pinX": 3.2,
-        "pin2": 4.2,
+        "pinX": 3.21,
+        "pin2": 4.19,
         "novig_1": 46.6,
-        "novig_X": 30.3,
-        "novig_2": 23.1,
+        "novig_X": 30.2,
+        "novig_2": 23.2,
         "mkt_prob": 46.6,
-        "vig_pct": 3.14,
-        "edge": 10.0,
+        "vig_pct": 3.1,
+        "edge": 9.9,
         "misalign": null,
         "market_fav": "1",
         "components": {
           "value": 40.0,
           "coherence": 30.0,
           "movement": 0.0,
-          "liquidity": 6.2
+          "liquidity": 6.3
         },
-        "movement_pct": 1.46,
+        "movement_pct": 0.97,
         "surprise_idx": 0.252
       }
     },
@@ -494,26 +494,26 @@
         "pp_pct": 72.9
       },
       "ov": {
-        "score": 76.1,
-        "pin1": 2.33,
-        "pinX": 3.08,
-        "pin2": 3.6,
-        "novig_1": 41.6,
-        "novig_X": 31.5,
+        "score": 78.3,
+        "pin1": 2.34,
+        "pinX": 3.06,
+        "pin2": 3.61,
+        "novig_1": 41.4,
+        "novig_X": 31.7,
         "novig_2": 26.9,
-        "mkt_prob": 41.6,
-        "vig_pct": 3.16,
-        "edge": 13.1,
+        "mkt_prob": 41.4,
+        "vig_pct": 3.12,
+        "edge": 13.2,
         "misalign": null,
         "market_fav": "1",
         "components": {
           "value": 40.0,
           "coherence": 30.0,
-          "movement": 0.0,
-          "liquidity": 6.1
+          "movement": 2.0,
+          "liquidity": 6.3
         },
-        "movement_pct": 2.64,
-        "surprise_idx": 0.192
+        "movement_pct": 3.08,
+        "surprise_idx": 0.189
       }
     },
     {
@@ -524,11 +524,11 @@
       "date": "20/12/2026",
       "time": "20:45",
       "pred": {
-        "home": 0.5376,
+        "home": 0.4876,
         "draw": 0.2499,
-        "away": 0.2125,
-        "dc1x": 0.7875,
-        "dcx2": 0.4624,
+        "away": 0.2625,
+        "dc1x": 0.7375,
+        "dcx2": 0.5124,
         "dc12": 0.7501,
         "over25": 0.6023,
         "under25": 0.3977,
@@ -536,9 +536,9 @@
         "bttsN": 0.3774,
         "xg_h": "1.61",
         "xg_a": "1.51",
-        "conf": 0.4072,
+        "conf": 0.388,
         "best": "1",
-        "bestP": 0.5376,
+        "bestP": 0.4876,
         "combo": "1+BTTS",
         "comboP": 0.6226
       },
@@ -551,26 +551,26 @@
         "pp_pct": 60.6
       },
       "ov": {
-        "score": 61.5,
-        "pin1": 2.76,
-        "pinX": 4.03,
-        "pin2": 2.38,
-        "novig_1": 35.2,
-        "novig_X": 24.1,
-        "novig_2": 40.8,
-        "mkt_prob": 35.2,
-        "vig_pct": 3.06,
-        "edge": 18.6,
+        "score": 77.0,
+        "pin1": 2.57,
+        "pinX": 3.99,
+        "pin2": 2.55,
+        "novig_1": 37.7,
+        "novig_X": 24.3,
+        "novig_2": 38.0,
+        "mkt_prob": 37.7,
+        "vig_pct": 3.19,
+        "edge": 11.0,
         "misalign": null,
         "market_fav": "2",
         "components": {
           "value": 40.0,
           "coherence": 15.0,
-          "movement": 0.0,
-          "liquidity": 6.5
+          "movement": 16.0,
+          "liquidity": 6.0
         },
-        "movement_pct": -0.72,
-        "surprise_idx": 0.114
+        "movement_pct": -7.55,
+        "surprise_idx": 0.144
       }
     },
     {
@@ -608,25 +608,25 @@
         "pp_pct": 44.6
       },
       "ov": {
-        "score": 38.4,
-        "pin1": 1.97,
+        "score": 37.6,
+        "pin1": 1.96,
         "pinX": 3.91,
         "pin2": 3.74,
-        "novig_1": 49.2,
+        "novig_1": 49.4,
         "novig_X": 24.8,
         "novig_2": 25.9,
-        "mkt_prob": 49.2,
-        "vig_pct": 3.07,
-        "edge": -6.3,
+        "mkt_prob": 49.4,
+        "vig_pct": 3.33,
+        "edge": -6.4,
         "misalign": null,
         "market_fav": "1",
         "components": {
           "value": 0.0,
           "coherence": 30.0,
           "movement": 2.0,
-          "liquidity": 6.4
+          "liquidity": 5.6
         },
-        "movement_pct": 3.17,
+        "movement_pct": 3.7,
         "surprise_idx": 0.207
       }
     },
@@ -665,26 +665,26 @@
         "pp_pct": 59.3
       },
       "ov": {
-        "score": 67.4,
-        "pin1": 1.83,
-        "pinX": 3.82,
-        "pin2": 4.44,
-        "novig_1": 52.9,
-        "novig_X": 25.3,
-        "novig_2": 21.8,
-        "mkt_prob": 52.9,
-        "vig_pct": 3.35,
-        "edge": 6.4,
+        "score": 68.9,
+        "pin1": 1.84,
+        "pinX": 3.77,
+        "pin2": 4.45,
+        "novig_1": 52.6,
+        "novig_X": 25.7,
+        "novig_2": 21.7,
+        "mkt_prob": 52.6,
+        "vig_pct": 3.34,
+        "edge": 6.7,
         "misalign": null,
         "market_fav": "1",
         "components": {
-          "value": 31.9,
+          "value": 33.3,
           "coherence": 30.0,
           "movement": 0.0,
           "liquidity": 5.5
         },
-        "movement_pct": 1.1,
-        "surprise_idx": 0.192
+        "movement_pct": 1.66,
+        "surprise_idx": 0.187
       }
     },
     {
@@ -722,15 +722,15 @@
         "pp_pct": 54.7
       },
       "ov": {
-        "score": 34.8,
+        "score": 34.7,
         "pin1": 1.25,
-        "pinX": 7.09,
-        "pin2": 9.95,
+        "pinX": 7.08,
+        "pin2": 9.93,
         "novig_1": 76.8,
-        "novig_X": 13.5,
+        "novig_X": 13.6,
         "novig_2": 9.7,
         "mkt_prob": 76.8,
-        "vig_pct": 4.15,
+        "vig_pct": 4.19,
         "edge": -16.5,
         "misalign": null,
         "market_fav": "1",
@@ -738,10 +738,10 @@
           "value": 0.0,
           "coherence": 30.0,
           "movement": 2.0,
-          "liquidity": 2.8
+          "liquidity": 2.7
         },
         "movement_pct": 5.04,
-        "surprise_idx": 0.329
+        "surprise_idx": 0.327
       }
     },
     {
@@ -752,21 +752,21 @@
       "date": "19/12/2026",
       "time": "16:00",
       "pred": {
-        "home": 0.619,
-        "draw": 0.3323,
-        "away": 0.0487,
-        "dc1x": 0.9513,
-        "dcx2": 0.381,
-        "dc12": 0.6677,
+        "home": 0.5859,
+        "draw": 0.3414,
+        "away": 0.0728,
+        "dc1x": 0.9272,
+        "dcx2": 0.4141,
+        "dc12": 0.6586,
         "over25": 0.4819,
         "under25": 0.5181,
         "bttsY": 0.437,
         "bttsN": 0.563,
         "xg_h": "1.88",
         "xg_a": "0.73",
-        "conf": 0.2209,
+        "conf": 0.2285,
         "best": "1",
-        "bestP": 0.619,
+        "bestP": 0.5859,
         "combo": "1+U3.5",
         "comboP": 0.7357
       },
@@ -788,7 +788,7 @@
         "novig_2": 12.0,
         "mkt_prob": 68.6,
         "vig_pct": 3.34,
-        "edge": -6.7,
+        "edge": -10.0,
         "misalign": null,
         "market_fav": "1",
         "components": {
@@ -797,8 +797,8 @@
           "movement": 10.0,
           "liquidity": 5.5
         },
-        "movement_pct": -2.78,
-        "surprise_idx": 0.254
+        "movement_pct": -2.08,
+        "surprise_idx": 0.26
       }
     },
     {
@@ -836,26 +836,26 @@
         "pp_pct": 59.1
       },
       "ov": {
-        "score": 75.6,
-        "pin1": 1.9,
-        "pinX": 4.01,
-        "pin2": 3.89,
-        "novig_1": 51.0,
-        "novig_X": 24.1,
-        "novig_2": 24.9,
-        "mkt_prob": 51.0,
-        "vig_pct": 3.28,
-        "edge": 8.0,
+        "score": 77.4,
+        "pin1": 1.84,
+        "pinX": 4.07,
+        "pin2": 4.13,
+        "novig_1": 52.7,
+        "novig_X": 23.8,
+        "novig_2": 23.5,
+        "mkt_prob": 52.7,
+        "vig_pct": 3.13,
+        "edge": 6.2,
         "misalign": null,
         "market_fav": "1",
         "components": {
-          "value": 39.8,
+          "value": 31.1,
           "coherence": 30.0,
-          "movement": 0.0,
-          "liquidity": 5.7
+          "movement": 10.0,
+          "liquidity": 6.2
         },
-        "movement_pct": 0.0,
-        "surprise_idx": 0.211
+        "movement_pct": -3.66,
+        "surprise_idx": 0.215
       }
     },
     {
@@ -911,7 +911,7 @@
           "movement": 0.0,
           "liquidity": 4.9
         },
-        "movement_pct": 0.0,
+        "movement_pct": -0.75,
         "surprise_idx": 0.488
       }
     },
@@ -968,7 +968,7 @@
           "movement": 2.0,
           "liquidity": 6.6
         },
-        "movement_pct": 4.9,
+        "movement_pct": 5.39,
         "surprise_idx": 0.164
       }
     },
@@ -980,11 +980,11 @@
       "date": "20/12/2026",
       "time": "15:00",
       "pred": {
-        "home": 0.5523,
+        "home": 0.5023,
         "draw": 0.3467,
-        "away": 0.101,
-        "dc1x": 0.899,
-        "dcx2": 0.4477,
+        "away": 0.151,
+        "dc1x": 0.849,
+        "dcx2": 0.4977,
         "dc12": 0.6533,
         "over25": 0.546,
         "under25": 0.454,
@@ -992,10 +992,10 @@
         "bttsN": 0.429,
         "xg_h": "1.62",
         "xg_a": "1.24",
-        "conf": 0.2109,
+        "conf": 0.2151,
         "best": "1",
-        "bestP": 0.5523,
-        "combo": "1+O1.5",
+        "bestP": 0.5023,
+        "combo": "X+O1.5",
         "comboP": 0.7798
       },
       "pp": {
@@ -1007,25 +1007,25 @@
         "pp_pct": 56.4
       },
       "ov": {
-        "score": 78.6,
+        "score": 78.2,
         "pin1": 2.36,
         "pinX": 3.4,
-        "pin2": 3.2,
+        "pin2": 3.19,
         "novig_1": 41.1,
         "novig_X": 28.5,
-        "novig_2": 30.3,
+        "novig_2": 30.4,
         "mkt_prob": 41.1,
-        "vig_pct": 3.03,
-        "edge": 14.1,
+        "vig_pct": 3.13,
+        "edge": 9.1,
         "misalign": null,
         "market_fav": "1",
         "components": {
           "value": 40.0,
           "coherence": 30.0,
           "movement": 2.0,
-          "liquidity": 6.6
+          "liquidity": 6.2
         },
-        "movement_pct": 5.38,
+        "movement_pct": 5.83,
         "surprise_idx": 0.159
       }
     },
@@ -1037,21 +1037,21 @@
       "date": "20/12/2026",
       "time": "17:30",
       "pred": {
-        "home": 0.6959,
-        "draw": 0.2628,
-        "away": 0.0413,
-        "dc1x": 0.9587,
-        "dcx2": 0.3041,
-        "dc12": 0.7372,
+        "home": 0.6828,
+        "draw": 0.2741,
+        "away": 0.0431,
+        "dc1x": 0.9569,
+        "dcx2": 0.3172,
+        "dc12": 0.7259,
         "over25": 0.6122,
         "under25": 0.3878,
         "bttsY": 0.4999,
         "bttsN": 0.5001,
         "xg_h": "2.36",
         "xg_a": "0.8",
-        "conf": 0.2387,
+        "conf": 0.2505,
         "best": "1",
-        "bestP": 0.6959,
+        "bestP": 0.6828,
         "combo": "1+O1.5",
         "comboP": 0.8238
       },
@@ -1064,25 +1064,25 @@
         "pp_pct": 86.2
       },
       "ov": {
-        "score": 44.3,
-        "pin1": 1.37,
-        "pinX": 5.5,
-        "pin2": 7.97,
-        "novig_1": 70.4,
-        "novig_X": 17.5,
-        "novig_2": 12.1,
-        "mkt_prob": 70.4,
-        "vig_pct": 3.72,
-        "edge": -0.8,
+        "score": 44.6,
+        "pin1": 1.38,
+        "pinX": 5.49,
+        "pin2": 7.73,
+        "novig_1": 69.9,
+        "novig_X": 17.6,
+        "novig_2": 12.5,
+        "mkt_prob": 69.9,
+        "vig_pct": 3.62,
+        "edge": -1.7,
         "misalign": null,
         "market_fav": "1",
         "components": {
           "value": 0.0,
           "coherence": 30.0,
           "movement": 10.0,
-          "liquidity": 4.3
+          "liquidity": 4.6
         },
-        "movement_pct": -4.86,
+        "movement_pct": -4.17,
         "surprise_idx": 0.488
       }
     },
@@ -1094,11 +1094,11 @@
       "date": "21/12/2026",
       "time": "21:00",
       "pred": {
-        "home": 0.3788,
+        "home": 0.3288,
         "draw": 0.3491,
-        "away": 0.2721,
-        "dc1x": 0.7279,
-        "dcx2": 0.6212,
+        "away": 0.3221,
+        "dc1x": 0.6779,
+        "dcx2": 0.6712,
         "dc12": 0.6509,
         "over25": 0.8149,
         "under25": 0.1851,
@@ -1106,9 +1106,9 @@
         "bttsN": 0.2096,
         "xg_h": "2.25",
         "xg_a": "2.15",
-        "conf": 0.1436,
-        "best": "1",
-        "bestP": 0.3788,
+        "conf": 0.152,
+        "best": "X",
+        "bestP": 0.3491,
         "combo": "X+O1.5",
         "comboP": 0.9337
       },
@@ -1121,21 +1121,21 @@
         "pp_pct": 32.4
       },
       "ov": {
-        "score": 35.9,
+        "score": 60.9,
         "pin1": 2.03,
         "pinX": 3.9,
         "pin2": 3.53,
         "novig_1": 47.7,
         "novig_X": 24.8,
         "novig_2": 27.4,
-        "mkt_prob": 47.7,
+        "mkt_prob": 24.8,
         "vig_pct": 3.23,
-        "edge": -9.8,
+        "edge": 10.1,
         "misalign": null,
         "market_fav": "1",
         "components": {
-          "value": 0.0,
-          "coherence": 30.0,
+          "value": 40.0,
+          "coherence": 15.0,
           "movement": 0.0,
           "liquidity": 5.9
         },
@@ -1163,7 +1163,7 @@
         "bttsN": 0.3838,
         "xg_h": "2.19",
         "xg_a": "1.19",
-        "conf": 0.4814,
+        "conf": 0.5146,
         "best": "1",
         "bestP": 0.5472,
         "combo": "1+O1.5",
@@ -1235,26 +1235,26 @@
         "pp_pct": 30.3
       },
       "ov": {
-        "score": 66.6,
-        "pin1": 2.17,
-        "pinX": 3.42,
-        "pin2": 3.62,
-        "novig_1": 44.8,
-        "novig_X": 28.4,
-        "novig_2": 26.8,
-        "mkt_prob": 44.8,
-        "vig_pct": 2.95,
-        "edge": 6.0,
+        "score": 72.2,
+        "pin1": 2.13,
+        "pinX": 3.43,
+        "pin2": 3.7,
+        "novig_1": 45.5,
+        "novig_X": 28.3,
+        "novig_2": 26.2,
+        "mkt_prob": 45.5,
+        "vig_pct": 3.13,
+        "edge": 5.2,
         "misalign": null,
         "market_fav": "1",
         "components": {
-          "value": 29.8,
+          "value": 26.0,
           "coherence": 30.0,
-          "movement": 0.0,
-          "liquidity": 6.8
+          "movement": 10.0,
+          "liquidity": 6.2
         },
-        "movement_pct": -1.81,
-        "surprise_idx": 0.231
+        "movement_pct": -3.62,
+        "surprise_idx": 0.239
       }
     },
     {
@@ -1265,11 +1265,11 @@
       "date": "19/12/2026",
       "time": "18:30",
       "pred": {
-        "home": 0.2341,
+        "home": 0.2841,
         "draw": 0.2827,
-        "away": 0.4832,
-        "dc1x": 0.5168,
-        "dcx2": 0.7659,
+        "away": 0.4332,
+        "dc1x": 0.5668,
+        "dcx2": 0.7159,
         "dc12": 0.7173,
         "over25": 0.4066,
         "under25": 0.5934,
@@ -1277,9 +1277,9 @@
         "bttsN": 0.5337,
         "xg_h": "1.25",
         "xg_a": "1.06",
-        "conf": 0.3046,
+        "conf": 0.3129,
         "best": "2",
-        "bestP": 0.4832,
+        "bestP": 0.4332,
         "combo": "X+U3.5",
         "comboP": 0.7973
       },
@@ -1292,26 +1292,26 @@
         "pp_pct": 51.7
       },
       "ov": {
-        "score": 68.3,
-        "pin1": 3.12,
+        "score": 43.1,
+        "pin1": 3.1,
         "pinX": 3.67,
         "pin2": 2.29,
-        "novig_1": 31.1,
-        "novig_X": 26.5,
-        "novig_2": 42.4,
-        "mkt_prob": 42.4,
-        "vig_pct": 2.97,
-        "edge": 5.9,
+        "novig_1": 31.3,
+        "novig_X": 26.4,
+        "novig_2": 42.3,
+        "mkt_prob": 42.3,
+        "vig_pct": 3.17,
+        "edge": 1.0,
         "misalign": null,
         "market_fav": "2",
         "components": {
-          "value": 29.6,
+          "value": 5.0,
           "coherence": 30.0,
           "movement": 2.0,
-          "liquidity": 6.8
+          "liquidity": 6.1
         },
-        "movement_pct": 10.25,
-        "surprise_idx": 0.111
+        "movement_pct": 9.54,
+        "surprise_idx": 0.108
       }
     },
     {
@@ -1322,21 +1322,21 @@
       "date": "19/12/2026",
       "time": "21:00",
       "pred": {
-        "home": 0.7743,
-        "draw": 0.1872,
-        "away": 0.0385,
-        "dc1x": 0.9615,
-        "dcx2": 0.2257,
-        "dc12": 0.8128,
+        "home": 0.7666,
+        "draw": 0.1936,
+        "away": 0.0398,
+        "dc1x": 0.9602,
+        "dcx2": 0.2334,
+        "dc12": 0.8064,
         "over25": 0.841,
         "under25": 0.159,
         "bttsY": 0.7613,
         "bttsN": 0.2387,
         "xg_h": "3.02",
         "xg_a": "1.61",
-        "conf": 0.5307,
+        "conf": 0.5599,
         "best": "1",
-        "bestP": 0.7743,
+        "bestP": 0.7666,
         "combo": "1+BTTS",
         "comboP": 0.7613
       },
@@ -1349,25 +1349,25 @@
         "pp_pct": 65.4
       },
       "ov": {
-        "score": 35.7,
+        "score": 35.6,
         "pin1": 1.13,
-        "pinX": 10.97,
-        "pin2": 17.65,
+        "pinX": 10.94,
+        "pin2": 17.6,
         "novig_1": 85.7,
         "novig_X": 8.8,
         "novig_2": 5.5,
         "mkt_prob": 85.7,
-        "vig_pct": 3.28,
-        "edge": -8.3,
+        "vig_pct": 3.32,
+        "edge": -9.0,
         "misalign": null,
         "market_fav": "1",
         "components": {
           "value": 0.0,
           "coherence": 30.0,
           "movement": 0.0,
-          "liquidity": 5.7
+          "liquidity": 5.6
         },
-        "movement_pct": 0.0,
+        "movement_pct": 0.89,
         "surprise_idx": 0.488
       }
     },
@@ -1391,7 +1391,7 @@
         "bttsN": 0.4346,
         "xg_h": "1.81",
         "xg_a": "1.12",
-        "conf": 0.5264,
+        "conf": 0.5597,
         "best": "1",
         "bestP": 0.6755,
         "combo": "1+O1.5",
@@ -1406,26 +1406,26 @@
         "pp_pct": 61.0
       },
       "ov": {
-        "score": 76.9,
-        "pin1": 1.58,
-        "pinX": 4.43,
-        "pin2": 5.62,
-        "novig_1": 61.1,
-        "novig_X": 21.8,
-        "novig_2": 17.2,
-        "mkt_prob": 61.1,
-        "vig_pct": 3.66,
-        "edge": 6.5,
+        "score": 80.9,
+        "pin1": 1.6,
+        "pinX": 4.4,
+        "pin2": 5.54,
+        "novig_1": 60.5,
+        "novig_X": 22.0,
+        "novig_2": 17.5,
+        "mkt_prob": 60.5,
+        "vig_pct": 3.28,
+        "edge": 7.0,
         "misalign": null,
         "market_fav": "1",
         "components": {
-          "value": 32.4,
+          "value": 35.1,
           "coherence": 30.0,
           "movement": 10.0,
-          "liquidity": 4.5
+          "liquidity": 5.7
         },
-        "movement_pct": -3.64,
-        "surprise_idx": 0.428
+        "movement_pct": -3.03,
+        "surprise_idx": 0.421
       }
     },
     {
@@ -1463,26 +1463,26 @@
         "pp_pct": 36.7
       },
       "ov": {
-        "score": 52.9,
-        "pin1": 4.26,
-        "pinX": 3.62,
-        "pin2": 1.92,
-        "novig_1": 22.8,
-        "novig_X": 26.8,
-        "novig_2": 50.5,
-        "mkt_prob": 50.5,
-        "vig_pct": 3.18,
-        "edge": 3.4,
+        "score": 53.6,
+        "pin1": 4.27,
+        "pinX": 3.65,
+        "pin2": 1.91,
+        "novig_1": 22.7,
+        "novig_X": 26.6,
+        "novig_2": 50.7,
+        "mkt_prob": 50.7,
+        "vig_pct": 3.17,
+        "edge": 3.1,
         "misalign": null,
         "market_fav": "2",
         "components": {
-          "value": 16.8,
+          "value": 15.5,
           "coherence": 30.0,
-          "movement": 0.0,
+          "movement": 2.0,
           "liquidity": 6.1
         },
-        "movement_pct": 2.42,
-        "surprise_idx": 0.211
+        "movement_pct": 3.39,
+        "surprise_idx": 0.212
       }
     },
     {
@@ -1493,11 +1493,11 @@
       "date": "20/12/2026",
       "time": "18:30",
       "pred": {
-        "home": 0.3978,
+        "home": 0.4478,
         "draw": 0.3049,
-        "away": 0.2973,
-        "dc1x": 0.7027,
-        "dcx2": 0.6022,
+        "away": 0.2473,
+        "dc1x": 0.7527,
+        "dcx2": 0.5522,
         "dc12": 0.6951,
         "over25": 0.3409,
         "under25": 0.6591,
@@ -1505,9 +1505,9 @@
         "bttsN": 0.5943,
         "xg_h": "1.19",
         "xg_a": "0.88",
-        "conf": 0.3807,
+        "conf": 0.4306,
         "best": "1",
-        "bestP": 0.3978,
+        "bestP": 0.4478,
         "combo": "X+U3.5",
         "comboP": 0.8452
       },
@@ -1520,26 +1520,26 @@
         "pp_pct": 59.7
       },
       "ov": {
-        "score": 39.0,
-        "pin1": 2.47,
-        "pinX": 3.16,
-        "pin2": 3.24,
-        "novig_1": 39.3,
-        "novig_X": 30.7,
+        "score": 64.8,
+        "pin1": 2.48,
+        "pinX": 3.15,
+        "pin2": 3.23,
+        "novig_1": 39.1,
+        "novig_X": 30.8,
         "novig_2": 30.0,
-        "mkt_prob": 39.3,
-        "vig_pct": 3.0,
-        "edge": 0.5,
+        "mkt_prob": 39.1,
+        "vig_pct": 3.03,
+        "edge": 5.6,
         "misalign": null,
         "market_fav": "1",
         "components": {
-          "value": 2.4,
+          "value": 28.2,
           "coherence": 30.0,
           "movement": 0.0,
-          "liquidity": 6.7
+          "liquidity": 6.6
         },
-        "movement_pct": 1.65,
-        "surprise_idx": 0.164
+        "movement_pct": 2.48,
+        "surprise_idx": 0.161
       }
     },
     {
@@ -1577,26 +1577,26 @@
         "pp_pct": 39.5
       },
       "ov": {
-        "score": 75.4,
-        "pin1": 1.83,
-        "pinX": 3.66,
-        "pin2": 4.72,
-        "novig_1": 53.0,
-        "novig_X": 26.5,
-        "novig_2": 20.5,
-        "mkt_prob": 53.0,
-        "vig_pct": 3.15,
-        "edge": 7.5,
+        "score": 65.9,
+        "pin1": 1.78,
+        "pinX": 3.73,
+        "pin2": 4.94,
+        "novig_1": 54.4,
+        "novig_X": 26.0,
+        "novig_2": 19.6,
+        "mkt_prob": 54.4,
+        "vig_pct": 3.23,
+        "edge": 6.0,
         "misalign": null,
         "market_fav": "1",
         "components": {
-          "value": 37.3,
+          "value": 30.0,
           "coherence": 30.0,
-          "movement": 2.0,
-          "liquidity": 6.2
+          "movement": 0.0,
+          "liquidity": 5.9
         },
-        "movement_pct": 3.39,
-        "surprise_idx": 0.33
+        "movement_pct": 0.56,
+        "surprise_idx": 0.347
       }
     },
     {
@@ -1607,11 +1607,11 @@
       "date": "20/12/2026",
       "time": "21:00",
       "pred": {
-        "home": 0.1105,
+        "home": 0.0605,
         "draw": 0.2538,
-        "away": 0.6357,
-        "dc1x": 0.3643,
-        "dcx2": 0.8895,
+        "away": 0.6857,
+        "dc1x": 0.3143,
+        "dcx2": 0.9395,
         "dc12": 0.7462,
         "over25": 0.5482,
         "under25": 0.4518,
@@ -1619,9 +1619,9 @@
         "bttsN": 0.4511,
         "xg_h": "1.07",
         "xg_a": "1.8",
-        "conf": 0.4872,
+        "conf": 0.5371,
         "best": "2",
-        "bestP": 0.6357,
+        "bestP": 0.6857,
         "combo": "2+O1.5",
         "comboP": 0.7814
       },
@@ -1634,7 +1634,7 @@
         "pp_pct": 20.0
       },
       "ov": {
-        "score": 33.2,
+        "score": 35.2,
         "pin1": 10.84,
         "pinX": 6.75,
         "pin2": 1.25,
@@ -1643,16 +1643,16 @@
         "novig_2": 76.9,
         "mkt_prob": 76.9,
         "vig_pct": 4.04,
-        "edge": -13.3,
+        "edge": -8.3,
         "misalign": null,
         "market_fav": "2",
         "components": {
           "value": 0.0,
           "coherence": 30.0,
-          "movement": 0.0,
+          "movement": 2.0,
           "liquidity": 3.2
         },
-        "movement_pct": 0.21,
+        "movement_pct": 14.59,
         "surprise_idx": 0.38
       }
     },
@@ -1691,26 +1691,26 @@
         "pp_pct": 43.2
       },
       "ov": {
-        "score": 61.5,
-        "pin1": 2.04,
+        "score": 61.2,
+        "pin1": 2.03,
         "pinX": 3.83,
-        "pin2": 3.58,
-        "novig_1": 47.6,
+        "pin2": 3.6,
+        "novig_1": 47.8,
         "novig_X": 25.3,
-        "novig_2": 27.1,
-        "mkt_prob": 27.1,
-        "vig_pct": 3.06,
-        "edge": 16.3,
+        "novig_2": 26.9,
+        "mkt_prob": 26.9,
+        "vig_pct": 3.15,
+        "edge": 16.5,
         "misalign": null,
         "market_fav": "1",
         "components": {
           "value": 40.0,
           "coherence": 15.0,
           "movement": 0.0,
-          "liquidity": 6.5
+          "liquidity": 6.2
         },
-        "movement_pct": 0.49,
-        "surprise_idx": 0.264
+        "movement_pct": 0.0,
+        "surprise_idx": 0.267
       }
     },
     {
@@ -1733,7 +1733,7 @@
         "bttsN": 0.3161,
         "xg_h": "3.26",
         "xg_a": "1.24",
-        "conf": 0.4158,
+        "conf": 0.4404,
         "best": "1",
         "bestP": 0.6796,
         "combo": "1+O1.5",
@@ -1748,25 +1748,25 @@
         "pp_pct": 73.3
       },
       "ov": {
-        "score": 36.5,
-        "pin1": 1.33,
-        "pinX": 6.27,
-        "pin2": 7.99,
-        "novig_1": 72.5,
-        "novig_X": 15.4,
-        "novig_2": 12.1,
-        "mkt_prob": 72.5,
-        "vig_pct": 3.65,
-        "edge": -4.6,
+        "score": 37.0,
+        "pin1": 1.34,
+        "pinX": 6.18,
+        "pin2": 7.87,
+        "novig_1": 72.1,
+        "novig_X": 15.6,
+        "novig_2": 12.3,
+        "mkt_prob": 72.1,
+        "vig_pct": 3.51,
+        "edge": -4.1,
         "misalign": null,
         "market_fav": "1",
         "components": {
           "value": 0.0,
           "coherence": 30.0,
           "movement": 2.0,
-          "liquidity": 4.5
+          "liquidity": 5.0
         },
-        "movement_pct": 3.91,
+        "movement_pct": 4.69,
         "surprise_idx": 0.488
       }
     },
@@ -1830,21 +1830,21 @@
       "date": "19/12/2026",
       "time": "15:30",
       "pred": {
-        "home": 0.6096,
-        "draw": 0.2963,
-        "away": 0.0941,
-        "dc1x": 0.9059,
-        "dcx2": 0.3904,
-        "dc12": 0.7037,
+        "home": 0.6557,
+        "draw": 0.2946,
+        "away": 0.0497,
+        "dc1x": 0.9503,
+        "dcx2": 0.3443,
+        "dc12": 0.7054,
         "over25": 0.8355,
         "under25": 0.1645,
         "bttsY": 0.7511,
         "bttsN": 0.2489,
         "xg_h": "3.02",
         "xg_a": "1.56",
-        "conf": 0.3918,
+        "conf": 0.4327,
         "best": "1",
-        "bestP": 0.6096,
+        "bestP": 0.6557,
         "combo": "1+BTTS",
         "comboP": 0.7511
       },
@@ -1857,25 +1857,25 @@
         "pp_pct": 77.5
       },
       "ov": {
-        "score": 45.7,
+        "score": 36.5,
         "pin1": 1.48,
-        "pinX": 5.53,
+        "pinX": 5.52,
         "pin2": 5.67,
         "novig_1": 65.4,
         "novig_X": 17.5,
         "novig_2": 17.1,
         "mkt_prob": 65.4,
-        "vig_pct": 3.29,
-        "edge": -4.5,
+        "vig_pct": 3.32,
+        "edge": 0.2,
         "misalign": null,
         "market_fav": "1",
         "components": {
-          "value": 0.0,
+          "value": 0.9,
           "coherence": 30.0,
-          "movement": 10.0,
-          "liquidity": 5.7
+          "movement": 0.0,
+          "liquidity": 5.6
         },
-        "movement_pct": -2.65,
+        "movement_pct": -1.99,
         "surprise_idx": 0.48
       }
     },
@@ -1966,26 +1966,26 @@
         "pp_pct": 70.7
       },
       "ov": {
-        "score": 56.6,
+        "score": 56.7,
         "pin1": 1.63,
-        "pinX": 4.72,
-        "pin2": 4.76,
-        "novig_1": 59.2,
-        "novig_X": 20.5,
-        "novig_2": 20.3,
-        "mkt_prob": 59.2,
-        "vig_pct": 3.54,
-        "edge": 2.4,
+        "pinX": 4.74,
+        "pin2": 4.78,
+        "novig_1": 59.4,
+        "novig_X": 20.4,
+        "novig_2": 20.2,
+        "mkt_prob": 59.4,
+        "vig_pct": 3.37,
+        "edge": 2.3,
         "misalign": null,
         "market_fav": "1",
         "components": {
-          "value": 11.8,
+          "value": 11.3,
           "coherence": 30.0,
           "movement": 10.0,
-          "liquidity": 4.9
+          "liquidity": 5.4
         },
         "movement_pct": -4.68,
-        "surprise_idx": 0.405
+        "surprise_idx": 0.407
       }
     },
     {
@@ -2023,26 +2023,26 @@
         "pp_pct": 66.6
       },
       "ov": {
-        "score": 50.9,
-        "pin1": 2.23,
+        "score": 58.5,
+        "pin1": 2.15,
         "pinX": 4.22,
-        "pin2": 2.89,
-        "novig_1": 43.5,
+        "pin2": 3.03,
+        "novig_1": 45.1,
         "novig_X": 23.0,
-        "novig_2": 33.6,
-        "mkt_prob": 33.6,
-        "vig_pct": 3.14,
-        "edge": 5.9,
+        "novig_2": 32.0,
+        "mkt_prob": 32.0,
+        "vig_pct": 3.21,
+        "edge": 7.5,
         "misalign": null,
         "market_fav": "1",
         "components": {
-          "value": 29.7,
+          "value": 37.6,
           "coherence": 15.0,
           "movement": 0.0,
-          "liquidity": 6.2
+          "liquidity": 6.0
         },
-        "movement_pct": 1.37,
-        "surprise_idx": 0.215
+        "movement_pct": -1.83,
+        "surprise_idx": 0.234
       }
     },
     {
@@ -2098,7 +2098,7 @@
           "movement": 16.0,
           "liquidity": 5.8
         },
-        "movement_pct": -5.77,
+        "movement_pct": -5.29,
         "surprise_idx": 0.284
       }
     },
@@ -2110,11 +2110,11 @@
       "date": "20/12/2026",
       "time": "17:30",
       "pred": {
-        "home": 0.3432,
+        "home": 0.2932,
         "draw": 0.301,
-        "away": 0.3558,
-        "dc1x": 0.6442,
-        "dcx2": 0.6568,
+        "away": 0.4058,
+        "dc1x": 0.5942,
+        "dcx2": 0.7068,
         "dc12": 0.699,
         "over25": 0.6665,
         "under25": 0.3335,
@@ -2122,9 +2122,9 @@
         "bttsN": 0.3271,
         "xg_h": "1.71",
         "xg_a": "1.72",
-        "conf": 0.3021,
-        "best": "X",
-        "bestP": 0.301,
+        "conf": 0.3444,
+        "best": "2",
+        "bestP": 0.4058,
         "combo": "X+BTTS",
         "comboP": 0.6729
       },
@@ -2137,23 +2137,23 @@
         "pp_pct": 49.9
       },
       "ov": {
-        "score": 62.6,
+        "score": 37.5,
         "pin1": 3.88,
-        "pinX": 4.55,
+        "pinX": 4.54,
         "pin2": 1.8,
         "novig_1": 24.9,
         "novig_X": 21.3,
         "novig_2": 53.8,
-        "mkt_prob": 21.3,
-        "vig_pct": 3.31,
-        "edge": 8.8,
+        "mkt_prob": 53.8,
+        "vig_pct": 3.36,
+        "edge": -13.2,
         "misalign": null,
         "market_fav": "2",
         "components": {
-          "value": 40.0,
-          "coherence": 15.0,
+          "value": 0.0,
+          "coherence": 30.0,
           "movement": 2.0,
-          "liquidity": 5.6
+          "liquidity": 5.5
         },
         "movement_pct": 3.19,
         "surprise_idx": 0.186
@@ -2179,7 +2179,7 @@
         "bttsN": 0.4444,
         "xg_h": "1.72",
         "xg_a": "1.13",
-        "conf": 0.2399,
+        "conf": 0.268,
         "best": "1",
         "bestP": 0.4045,
         "combo": "X+O1.5",
@@ -2251,26 +2251,26 @@
         "pp_pct": 63.5
       },
       "ov": {
-        "score": 30.5,
-        "pin1": 1.74,
-        "pinX": 4.1,
-        "pin2": 4.35,
-        "novig_1": 54.8,
-        "novig_X": 23.3,
-        "novig_2": 21.9,
-        "mkt_prob": 54.8,
-        "vig_pct": 4.85,
-        "edge": -2.9,
+        "score": 32.0,
+        "pin1": 1.75,
+        "pinX": 4.04,
+        "pin2": 4.3,
+        "novig_1": 54.3,
+        "novig_X": 23.5,
+        "novig_2": 22.1,
+        "mkt_prob": 54.3,
+        "vig_pct": 5.15,
+        "edge": -2.4,
         "misalign": null,
         "market_fav": "1",
         "components": {
           "value": 0.0,
           "coherence": 30.0,
-          "movement": 0.0,
-          "liquidity": 0.5
+          "movement": 2.0,
+          "liquidity": 0.0
         },
-        "movement_pct": 1.18,
-        "surprise_idx": 0.352
+        "movement_pct": 3.55,
+        "surprise_idx": 0.346
       }
     },
     {
@@ -2308,26 +2308,26 @@
         "pp_pct": 31.6
       },
       "ov": {
-        "score": 59.7,
-        "pin1": 3.88,
-        "pinX": 4.03,
-        "pin2": 1.84,
-        "novig_1": 24.6,
-        "novig_X": 23.6,
-        "novig_2": 51.8,
-        "mkt_prob": 23.6,
-        "vig_pct": 4.93,
-        "edge": 5.7,
+        "score": 46.7,
+        "pin1": 4.19,
+        "pinX": 4.13,
+        "pin2": 1.75,
+        "novig_1": 22.7,
+        "novig_X": 23.0,
+        "novig_2": 54.3,
+        "mkt_prob": 23.0,
+        "vig_pct": 5.22,
+        "edge": 6.3,
         "misalign": null,
         "market_fav": "2",
         "components": {
-          "value": 28.5,
+          "value": 31.7,
           "coherence": 15.0,
-          "movement": 16.0,
-          "liquidity": 0.2
+          "movement": 0.0,
+          "liquidity": 0.0
         },
-        "movement_pct": -5.38,
-        "surprise_idx": 0.189
+        "movement_pct": 2.44,
+        "surprise_idx": 0.212
       }
     },
     {
@@ -2407,7 +2407,7 @@
         "bttsN": 0.2294,
         "xg_h": "1.75",
         "xg_a": "2.7",
-        "conf": 0.3413,
+        "conf": 0.3662,
         "best": "2",
         "bestP": 0.5072,
         "combo": "2+BTTS",
@@ -2422,7 +2422,7 @@
         "pp_pct": 30.9
       },
       "ov": {
-        "score": 66.5,
+        "score": 76.5,
         "pin1": 3.01,
         "pinX": 3.86,
         "pin2": 2.19,
@@ -2437,10 +2437,10 @@
         "components": {
           "value": 35.8,
           "coherence": 30.0,
-          "movement": 0.0,
+          "movement": 10.0,
           "liquidity": 0.7
         },
-        "movement_pct": 1.94,
+        "movement_pct": -2.59,
         "surprise_idx": 0.103
       }
     },
@@ -2479,26 +2479,26 @@
         "pp_pct": 53.6
       },
       "ov": {
-        "score": 40.0,
-        "pin1": 1.47,
-        "pinX": 4.95,
-        "pin2": 5.82,
-        "novig_1": 64.5,
-        "novig_X": 19.2,
-        "novig_2": 16.3,
-        "mkt_prob": 64.5,
-        "vig_pct": 5.41,
-        "edge": -6.0,
+        "score": 30.0,
+        "pin1": 1.45,
+        "pinX": 5.02,
+        "pin2": 6.02,
+        "novig_1": 65.4,
+        "novig_X": 18.9,
+        "novig_2": 15.8,
+        "mkt_prob": 65.4,
+        "vig_pct": 5.5,
+        "edge": -6.8,
         "misalign": null,
         "market_fav": "1",
         "components": {
           "value": 0.0,
           "coherence": 30.0,
-          "movement": 10.0,
+          "movement": 0.0,
           "liquidity": 0.0
         },
-        "movement_pct": -2.04,
-        "surprise_idx": 0.469
+        "movement_pct": -1.36,
+        "surprise_idx": 0.48
       }
     },
     {
@@ -2509,11 +2509,11 @@
       "date": "20/12/2026",
       "time": "14:30",
       "pred": {
-        "home": 0.3681,
+        "home": 0.4181,
         "draw": 0.2968,
-        "away": 0.3351,
-        "dc1x": 0.6649,
-        "dcx2": 0.6319,
+        "away": 0.2851,
+        "dc1x": 0.7149,
+        "dcx2": 0.5819,
         "dc12": 0.7032,
         "over25": 0.85,
         "under25": 0.15,
@@ -2521,9 +2521,9 @@
         "bttsN": 0.18,
         "xg_h": "2.28",
         "xg_a": "2.85",
-        "conf": 0.2693,
-        "best": "X",
-        "bestP": 0.2968,
+        "conf": 0.3067,
+        "best": "1",
+        "bestP": 0.4181,
         "combo": "X+BTTS",
         "comboP": 0.82
       },
@@ -2588,26 +2588,26 @@
         "pp_pct": 36.7
       },
       "ov": {
-        "score": 55.8,
-        "pin1": 2.18,
-        "pinX": 3.95,
-        "pin2": 2.98,
-        "novig_1": 43.8,
-        "novig_X": 24.2,
-        "novig_2": 32.0,
-        "mkt_prob": 32.0,
-        "vig_pct": 4.75,
-        "edge": 12.1,
+        "score": 66.0,
+        "pin1": 2.15,
+        "pinX": 3.99,
+        "pin2": 3.02,
+        "novig_1": 44.4,
+        "novig_X": 23.9,
+        "novig_2": 31.6,
+        "mkt_prob": 31.6,
+        "vig_pct": 4.69,
+        "edge": 12.5,
         "misalign": null,
         "market_fav": "1",
         "components": {
           "value": 40.0,
           "coherence": 15.0,
-          "movement": 0.0,
-          "liquidity": 0.8
+          "movement": 10.0,
+          "liquidity": 1.0
         },
-        "movement_pct": -0.9,
-        "surprise_idx": 0.218
+        "movement_pct": -3.15,
+        "surprise_idx": 0.226
       }
     },
     {
@@ -2618,11 +2618,11 @@
       "date": "20/12/2026",
       "time": "16:45",
       "pred": {
-        "home": 0.2396,
+        "home": 0.1896,
         "draw": 0.2633,
-        "away": 0.4971,
-        "dc1x": 0.5029,
-        "dcx2": 0.7604,
+        "away": 0.5471,
+        "dc1x": 0.4529,
+        "dcx2": 0.8104,
         "dc12": 0.7367,
         "over25": 0.8149,
         "under25": 0.1851,
@@ -2630,9 +2630,9 @@
         "bttsN": 0.2203,
         "xg_h": "1.89",
         "xg_a": "2.51",
-        "conf": 0.2581,
+        "conf": 0.2955,
         "best": "2",
-        "bestP": 0.4971,
+        "bestP": 0.5471,
         "combo": "2+BTTS",
         "comboP": 0.7797
       },
@@ -2654,7 +2654,7 @@
         "novig_2": 59.0,
         "mkt_prob": 59.0,
         "vig_pct": 5.23,
-        "edge": -9.3,
+        "edge": -4.3,
         "misalign": null,
         "market_fav": "2",
         "components": {
@@ -2687,7 +2687,7 @@
         "bttsN": 0.3755,
         "xg_h": "2.75",
         "xg_a": "1.1",
-        "conf": 0.4013,
+        "conf": 0.4262,
         "best": "1",
         "bestP": 0.7118,
         "combo": "1+O1.5",
@@ -2702,23 +2702,23 @@
         "pp_pct": 79.6
       },
       "ov": {
-        "score": 30.4,
+        "score": 30.0,
         "pin1": 1.12,
-        "pinX": 10.64,
-        "pin2": 16.17,
-        "novig_1": 85.1,
-        "novig_X": 9.0,
-        "novig_2": 5.9,
-        "mkt_prob": 85.1,
-        "vig_pct": 4.87,
-        "edge": -14.0,
+        "pinX": 10.45,
+        "pin2": 15.75,
+        "novig_1": 84.9,
+        "novig_X": 9.1,
+        "novig_2": 6.0,
+        "mkt_prob": 84.9,
+        "vig_pct": 5.2,
+        "edge": -13.7,
         "misalign": null,
         "market_fav": "1",
         "components": {
           "value": 0.0,
           "coherence": 30.0,
           "movement": 0.0,
-          "liquidity": 0.4
+          "liquidity": 0.0
         },
         "movement_pct": 0.0,
         "surprise_idx": 0.488
@@ -2732,11 +2732,11 @@
       "date": "19/12/2026",
       "time": "19:00",
       "pred": {
-        "home": 0.4156,
+        "home": 0.4656,
         "draw": 0.3498,
-        "away": 0.2346,
-        "dc1x": 0.7654,
-        "dcx2": 0.5844,
+        "away": 0.1846,
+        "dc1x": 0.8154,
+        "dcx2": 0.5344,
         "dc12": 0.6502,
         "over25": 0.3885,
         "under25": 0.6115,
@@ -2744,9 +2744,9 @@
         "bttsN": 0.546,
         "xg_h": "1.15",
         "xg_a": "1.09",
-        "conf": 0.2202,
+        "conf": 0.25,
         "best": "1",
-        "bestP": 0.4156,
+        "bestP": 0.4656,
         "combo": "X+U3.5",
         "comboP": 0.811
       },
@@ -2759,26 +2759,26 @@
         "pp_pct": 44.3
       },
       "ov": {
-        "score": 56.6,
-        "pin1": 2.62,
-        "pinX": 3.16,
-        "pin2": 2.87,
-        "novig_1": 36.5,
-        "novig_X": 30.2,
-        "novig_2": 33.3,
-        "mkt_prob": 36.5,
-        "vig_pct": 4.66,
-        "edge": 5.1,
+        "score": 80.8,
+        "pin1": 2.68,
+        "pinX": 3.15,
+        "pin2": 2.8,
+        "novig_1": 35.6,
+        "novig_X": 30.3,
+        "novig_2": 34.1,
+        "mkt_prob": 35.6,
+        "vig_pct": 4.77,
+        "edge": 10.9,
         "misalign": null,
         "market_fav": "1",
         "components": {
-          "value": 25.4,
+          "value": 40.0,
           "coherence": 30.0,
-          "movement": 0.0,
-          "liquidity": 1.1
+          "movement": 10.0,
+          "liquidity": 0.8
         },
-        "movement_pct": -1.8,
-        "surprise_idx": 0.142
+        "movement_pct": -3.6,
+        "surprise_idx": 0.141
       }
     },
     {
@@ -2903,11 +2903,11 @@
       "date": "20/12/2026",
       "time": "19:00",
       "pred": {
-        "home": 0.4757,
+        "home": 0.5257,
         "draw": 0.3444,
-        "away": 0.1799,
-        "dc1x": 0.8201,
-        "dcx2": 0.5243,
+        "away": 0.1299,
+        "dc1x": 0.8701,
+        "dcx2": 0.4743,
         "dc12": 0.6556,
         "over25": 0.6134,
         "under25": 0.3866,
@@ -2915,10 +2915,10 @@
         "bttsN": 0.3778,
         "xg_h": "1.8",
         "xg_a": "1.37",
-        "conf": 0.2349,
+        "conf": 0.2647,
         "best": "1",
-        "bestP": 0.4757,
-        "combo": "X+O1.5",
+        "bestP": 0.5257,
+        "combo": "1+O1.5",
         "comboP": 0.8246
       },
       "pp": {
@@ -2955,21 +2955,21 @@
       "date": "20/12/2026",
       "time": "21:30",
       "pred": {
-        "home": 0.6336,
-        "draw": 0.318,
-        "away": 0.0484,
-        "dc1x": 0.9516,
-        "dcx2": 0.3664,
-        "dc12": 0.682,
+        "home": 0.6046,
+        "draw": 0.3286,
+        "away": 0.0668,
+        "dc1x": 0.9332,
+        "dcx2": 0.3954,
+        "dc12": 0.6714,
         "over25": 0.3656,
         "under25": 0.6344,
         "bttsY": 0.4047,
         "bttsN": 0.5953,
         "xg_h": "1.38",
         "xg_a": "0.78",
-        "conf": 0.2318,
+        "conf": 0.242,
         "best": "1",
-        "bestP": 0.6336,
+        "bestP": 0.6046,
         "combo": "1+U3.5",
         "comboP": 0.8278
       },
@@ -2991,7 +2991,7 @@
         "novig_2": 31.4,
         "mkt_prob": 39.8,
         "vig_pct": 4.68,
-        "edge": 23.6,
+        "edge": 20.7,
         "misalign": null,
         "market_fav": "1",
         "components": {
@@ -3039,25 +3039,25 @@
         "pp_pct": 20.7
       },
       "ov": {
-        "score": 40.6,
-        "pin1": 16.25,
-        "pinX": 9.82,
+        "score": 30.7,
+        "pin1": 16.28,
+        "pinX": 9.86,
         "pin2": 1.13,
         "novig_1": 5.9,
         "novig_X": 9.7,
-        "novig_2": 84.4,
-        "mkt_prob": 84.4,
-        "vig_pct": 4.83,
-        "edge": -18.7,
+        "novig_2": 84.5,
+        "mkt_prob": 84.5,
+        "vig_pct": 4.78,
+        "edge": -18.8,
         "misalign": null,
         "market_fav": "2",
         "components": {
           "value": 0.0,
           "coherence": 30.0,
-          "movement": 10.0,
-          "liquidity": 0.6
+          "movement": 0.0,
+          "liquidity": 0.7
         },
-        "movement_pct": -4.28,
+        "movement_pct": 0.93,
         "surprise_idx": 0.416
       }
     },
@@ -3069,11 +3069,11 @@
       "date": "21/12/2026",
       "time": "21:45",
       "pred": {
-        "home": 0.1942,
+        "home": 0.1442,
         "draw": 0.3081,
-        "away": 0.4978,
-        "dc1x": 0.5022,
-        "dcx2": 0.8058,
+        "away": 0.5478,
+        "dc1x": 0.4522,
+        "dcx2": 0.8558,
         "dc12": 0.6919,
         "over25": 0.4847,
         "under25": 0.5153,
@@ -3081,10 +3081,10 @@
         "bttsN": 0.5152,
         "xg_h": "0.89",
         "xg_a": "1.72",
-        "conf": 0.2378,
+        "conf": 0.2675,
         "best": "2",
-        "bestP": 0.4978,
-        "combo": "X+O1.5",
+        "bestP": 0.5478,
+        "combo": "2+O1.5",
         "comboP": 0.735
       },
       "pp": {
@@ -3105,7 +3105,7 @@
         "novig_2": 65.5,
         "mkt_prob": 65.5,
         "vig_pct": 5.25,
-        "edge": -15.8,
+        "edge": -10.8,
         "misalign": null,
         "market_fav": "2",
         "components": {
@@ -3114,7 +3114,7 @@
           "movement": 0.0,
           "liquidity": 0.0
         },
-        "movement_pct": -1.56,
+        "movement_pct": 0.14,
         "surprise_idx": 0.324
       }
     },
@@ -3171,7 +3171,7 @@
           "movement": 0.0,
           "liquidity": 0.0
         },
-        "movement_pct": null,
+        "movement_pct": 2.26,
         "surprise_idx": 0.266
       }
     },
@@ -3195,7 +3195,7 @@
         "bttsN": 0.4905,
         "xg_h": "2.2",
         "xg_a": "0.85",
-        "conf": 0.3099,
+        "conf": 0.3298,
         "best": "1",
         "bestP": 0.7099,
         "combo": "1+O1.5",
@@ -3228,7 +3228,7 @@
           "movement": 0.0,
           "liquidity": 0.0
         },
-        "movement_pct": null,
+        "movement_pct": 0.0,
         "surprise_idx": 0.488
       }
     },
